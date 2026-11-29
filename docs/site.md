@@ -32,6 +32,31 @@ be grounded in the user's own machine, lead with a copyable brief for a session 
 coworkspace. The agent should inspect first, preserve owner approvals, and use read-only checks
 when no change is required.
 
+## What the home page sells
+
+The home page sells **Ronin Hosted**: the customer's own virtual machine in the cloud, with Ronin
+built in as the working environment for managing their team of agents. It opens on "Your own
+virtual machine, with Ronin built in." and walks four points in order: the VM ready to use, work
+directly or manage the project through Project Work Items, no lock-in, and the work keeps running
+when the laptop closes.
+
+- **One full Ronin.** Every size has the whole Ronin environment; the site never sells Cowork and
+  Services as tiers. Self-hosted Ronin is the same full product, offered as a smaller second path
+  (the open-source repositories).
+- **Ronin is not an agent, a harness or a model provider.** The Hosted price covers the VM and
+  the Ronin environment. Customers bring their own Claude, Codex and other subscriptions; Ronin's
+  API for open-source models is optional and never preferred over them.
+- **Sizes are sold by Agents and plain-language compute**, never CPU or RAM: Ronin $9 (2 Agents,
+  5 GB), Micro $15 (3–5 Agents, 18 GB), Team $30 (8–12 Agents, 30 GB), per month excluding VAT;
+  extra storage separately.
+- **The Business Lounge owns the account.** Sign-up, sign-in, payment and opening the office live
+  at `https://hq.roninhosted.com/`; every "Get Ronin Hosted" and "Sign in" goes there, and the site
+  never rebuilds those screens.
+- **Customer language only.** Parks, units, gateways and tokens stay out of public copy; so do
+  Cowork and Services as product names.
+- Public copy stays in the owner's words; a change of look that makes a line stale is raised with
+  him, not reworded.
+
 ## Explainer page contract
 
 New explainers start from `wip/explainer-template/index.html`. The hosting configuration returns
