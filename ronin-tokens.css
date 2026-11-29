@@ -1,4 +1,4 @@
-/* COPY of ronin-cowork public/tokens.css (86e3c276). Don't edit here: change it there, then copy it over this file. */
+/* COPY of ronin-cowork public/tokens.css (222e9180). Don't edit here: change it there, then copy it over this file. */
 /* This is Ronin's one palette. The website and the Business Lounge carry a copy of this file:
    change it here, then copy it to them with: npm run tokens -- <checkout>... (each repo's team
    commits its copies). */
@@ -19,6 +19,7 @@
   --workbench-bg: var(--surface);  /* the page behind the workspaces */
   --selector-bg: var(--surface);   /* the selector column */
   --tile-bg: var(--surface);       /* every agent tile, in every view */
+  --player-bg: var(--inset);       /* the player seat's card: one step lifted off the workbench (samurai_lab design/PLAYER.md) */
 
   /* A line has to be seen: hairline near 2:1 on the panel, edges near 3:1 or better. */
   --line: #3d475c;
@@ -31,24 +32,50 @@
      read, so it stays at 6:1 or better on the panel; dim, the placeholder grey, at 3.5:1. */
   --muted: #949eb0;
 
-  --accent: #e0af68;
+  /* THE JAPANESE PALETTE (owner, 29 Nov; samurai_lab/design/japanese_palette.html). Two colours
+     split the office: kaki (柿) for Agents, entered by Team; ai (藍) for Work Items, entered by
+     Epic. A head is the deep shade; an edge or mark is the lifted one. Hanada is an edge or mark
+     only, never a fill under a label: fills are ai. */
+  --agent: var(--kaki);       /* an Agent's edge or mark: 柿色 kaki-iro */
+  --agent-head: #9f563a;      /* an Agent's or Team's head and its main button: 柿渋 kakishibu */
+  --agent-line: #84391f;      /* the line under a Team head: kaki-deep */
+  --item: #2792c3;            /* a Work Item's edge or mark: 縹 hanada */
+  --item-head: #165e83;       /* a Work Item's or Epic's head and its main button: 藍 ai */
+  /* The ⚑ flag, and only the glyph: 山吹 yamabuki. The words beside it are ordinary text. */
+  --flag: #f8b500;
 
-  --focus-ring: var(--kaki);
-  --accent-2: #81a2be;
+  /* A MAIN BUTTON TAKES THE COLOUR OF WHAT IT ACTS ON: kakishibu on an Agent (Launch, Chat), ai
+     on a Work Item (Promote, Open), ink for anything else (Enter, Save). One solid per view. */
+  --press: var(--fg-strong);
+  --press-fg: var(--surface);
+  --press-hover: color-mix(in srgb, var(--press) 84%, var(--surface));
+  --press-agent: var(--agent-head);
+  --press-agent-hover: color-mix(in srgb, var(--agent-head) 86%, #000);
+  --press-item: var(--item-head);
+  --press-item-hover: color-mix(in srgb, var(--item-head) 86%, #000);
+  --press-mark-fg: var(--on-strong);
 
-  --define-line: var(--accent-2);
-  --accent-deep: #d8a13a;
+  --accent: var(--item);
 
-  --ok: #b5bd68;
-  --ok-2: #7fd4a8;
-  --warn: #f0c674;
-  --status-red: #e0705f;
+  --focus-ring: var(--fg-strong);
+  --accent-2: var(--item);
 
-  --bad: #cc6666;
-  --bad-soft: #e6a1a1;
-  --bad-deep: #a33c33;
-  --bad-ground: #3a1416;
-  --bad-fg: #f2d6d6;
+  /* The line that defines a surface follows its workbench's head (style.css's workbench switch):
+     kaki-deep on a Team, ai on an Epic, graphite elsewhere. */
+  --define-line: var(--current-head-line, var(--item-head));
+  --accent-deep: var(--agent-line);
+
+  --ok: #68be8d;  /* Done: 若竹 wakatake */
+  --ok-2: var(--ok);
+  /* No warning-coloured text (owner): a warning reads in ordinary text, the ⚑ glyph beside it. */
+  --warn: var(--fg-strong);
+  --status-red: var(--bad);
+
+  --bad: #e16b8c;  /* Failed: 紅梅 kōbai, a pink-red clear of kaki */
+  --bad-soft: #eea5b9;
+  --bad-deep: #a8435f;
+  --bad-ground: #3a1420;
+  --bad-fg: #f6d5df;
   --info: #6ea8fe;
   /* Jira's own work-type colours, the same in every theme: the item island's kind symbols (js/tile-island.js). */
   --jira-epic: #904ee2;
@@ -63,19 +90,26 @@
   --shadow-menu: 0 8px 24px rgb(0 0 0 / 45%);
   --shadow-sheet: 0 12px 34px rgb(0 0 0 / 50%);
 
-  --kaki: #c46243;
-  --kaki-lift: #e08163;
+  --kaki: #ed6d3d; /* 柿色 kaki-iro, lifted to read on the dark shell; the brand mark keeps #c46243 */
+  --kaki-lift: #f28b63;
   /* the one interaction fill: the row, stone or card you are on, have chosen, or are dropping onto */
-  --selected: color-mix(in srgb, var(--kaki) 9%, var(--surface));
-  --aiiro: #274a78;
-  --link: #8fb0dc; /* aiiro, lifted to read on the dark shell */
+  --selected: color-mix(in srgb, #c46243 9%, var(--surface)); /* today's fill: the brand kaki, not the lifted mark */
+  /* THE RECOMMENDED WAY IN (owner, 28 Nov): a hint, like a favourite, that this is the one to
+     open: All Hands' Home slab and its card in the selector. Teams' green, fading left to right
+     from the wash to the fade, with its edge. Both shells: it follows --ok-2 and --surface. */
+  --recommend: var(--ok-2);
+  --recommend-wash: color-mix(in srgb, var(--recommend) 14%, var(--surface));
+  --recommend-fade: color-mix(in srgb, var(--recommend) 4%, var(--surface));
+  --recommend-edge: color-mix(in srgb, var(--recommend) 30%, var(--line-2));
+  --link: var(--fg-strong); /* links are underlined text: no colour is spent on them */
 
-  /* The kaki fill and its ink: the Setup step bar's answered mark and the Garden Canvas
-     button. Kaki on white fails at small sizes, so light fills with the deeper kaki-lift. */
-  --kaki-fill: var(--kaki);
-  --kaki-fill-ink: var(--surface);
+  /* The solid fill of Setup and the Garden Canvas: the step bar's answered mark, a chosen way,
+     the Garden Canvas button. They act on neither an Agent nor a Work Item, so they are ink
+     (the name is older than the Japanese palette). */
+  --kaki-fill: var(--press);
+  --kaki-fill-ink: var(--press-fg);
 
-  --kaki-fill-hover: var(--kaki-lift);
+  --kaki-fill-hover: var(--press-hover);
 
   /* The landscape lines drawn behind Home (the rice terraces) and the Garden Canvas. */
   --ch-horizon-ink: var(--kaki);
@@ -177,25 +211,32 @@
   --bar-place-bg: #090a0c;
   --bar-place-fg: var(--on-strong);
 
-  /* Header colours, one set per scope: admin (Setup, Home, Models, Workspaces, Settings) is
-     graphite, Teams is aiiro, a Team or Agent is kaki. The workbench switch reads these. */
+  /* Header colours, one set per scope: a Team or Agent is kakishibu, an Epic is ai, everything
+     else (Setup, Home, Models, Workspaces, Settings, Teams) is graphite: Teams has no colour of
+     its own. The workbench switch reads these. */
   --graphite: #3b3d42;
   --head-admin-bg: color-mix(in srgb, var(--graphite) 24%, var(--surface));
   --head-admin-fg: var(--fg-strong);
   --head-admin-muted: var(--muted);
   --head-admin-line: var(--graphite);
   --head-admin-edge: var(--edge-2);
-  --head-teams-bg: color-mix(in srgb, var(--aiiro) 24%, var(--surface));
-  --head-teams-fg: var(--fg-strong);
-  --head-teams-muted: var(--muted);
-  --head-teams-line: var(--aiiro);
-  --head-teams-edge: var(--edge-2);
-  --head-team-bg: #6f300e;
+  --head-teams-bg: var(--head-admin-bg);
+  --head-teams-fg: var(--head-admin-fg);
+  --head-teams-muted: var(--head-admin-muted);
+  --head-teams-line: var(--head-admin-line);
+  --head-teams-edge: var(--head-admin-edge);
+  --head-team-bg: var(--agent-head);
   --head-team-fg: var(--on-strong);
-  --head-team-muted: #d9b8ab;
-  --head-team-line: var(--define-line);
+  --head-team-muted: color-mix(in srgb, var(--on-strong) 78%, transparent);
+  --head-team-line: var(--agent-line);
   --head-team-edge: var(--edge);
-  --head-attention: #e0af68;
+  --head-epic-bg: var(--item-head);
+  --head-epic-fg: var(--on-strong);
+  --head-epic-muted: color-mix(in srgb, var(--on-strong) 78%, transparent);
+  --head-epic-line: var(--item-head);
+  --head-epic-edge: var(--edge);
+  /* 'awaiting you' written on a head; a ⚑ on a head is --flag */
+  --head-attention: #fff0dc;
 
   --edge: 1px;
   --edge-2: 2px;
@@ -215,12 +256,9 @@
 
 :root[data-theme='light'] {
 
-  /* LIGHT IS PAPER, INK AND ONE KAKI (samurai_lab/design/STYLE.md). Every neutral is a pure
-     grey, so kaki is the only colour with a hue; kaki is solid or absent. */
-  --head-team-bg: var(--kaki-lift);
-  --head-team-fg: var(--on-strong);
-  --head-team-muted: color-mix(in srgb, var(--on-strong) 78%, transparent);
-  --head-attention: #fff0dc;
+  /* LIGHT IS PAPER AND INK, with kaki for Agents and ai for Work Items (samurai_lab/design/
+     STYLE.md, japanese_palette.html). Every neutral is a pure grey. The heads, the hanada edge,
+     the flag and the press colours read the same values as dark. */
   --surface: #ffffff;
   --inset: #f4f4f4;
   --line: #b3b3b3;
@@ -231,27 +269,21 @@
   --muted: #5c5c5c;
   --selected: #ebebeb; /* a grey fill; the kaki edge the components draw says it is chosen */
   --graphite: #3a3a3a;
-  --link: var(--aiiro);
-  --accent: var(--kaki-lift);
-  --accent-2: var(--aiiro);
-  --accent-deep: #84391f;
-  --ok: #5c7a1d;
-  --ok-2: #1e7a4c;
-  --warn: #9a7b00;
-  --status-red: var(--bad);
-  --bad: #b02a3c; /* crimson: wrong never reads as brand */
-  --bad-soft: #8c2f3b;
-  --bad-deep: #952335;
-  --bad-ground: #f8e4e6;
-  --bad-fg: #5e1a24;
+  --press: var(--fg); /* ink: 黒 kuro #2b2b2b */
+  --accent: var(--item-head); /* ai: hanada is too light for text on white */
+  --accent-2: var(--item-head);
+  --ok: #007b43; /* Done: 常磐 tokiwa */
+  --bad: #b7282e; /* Failed: 茜 akane */
+  --bad-soft: #8f2a2f;
+  --bad-deep: #96202a;
+  --bad-ground: #f8e4e5;
+  --bad-fg: #5e1a1c;
   --info: #1f5fc9;
   --scrim: rgb(0 0 0 / 35%);
   --shadow-menu: 0 8px 24px rgb(30 30 30 / 18%);
   --shadow-sheet: 0 12px 34px rgb(30 30 30 / 22%);
+  --kaki: #c46243; /* the Agent mark on white: the brand kaki */
   --kaki-lift: #a34e2f;
-  --kaki-fill: var(--kaki-lift);
-  --kaki-fill-ink: var(--on-strong);
-  --kaki-fill-hover: color-mix(in srgb, var(--kaki-lift) 86%, #000);
   /* kaki at low opacity on white is pink: the landscape lines are grey in light */
   --ch-horizon-ink: var(--line-3);
   --gc-motif-ink: var(--line-3);
@@ -260,9 +292,6 @@
   --head-admin-bg: var(--graphite);
   --head-admin-fg: var(--on-strong);
   --head-admin-muted: color-mix(in srgb, var(--on-strong) 78%, transparent);
-  --head-teams-bg: var(--aiiro);
-  --head-teams-fg: var(--on-strong);
-  --head-teams-muted: color-mix(in srgb, var(--on-strong) 78%, transparent);
 
   --term-cube: invert;
   --term-cursor: var(--kaki-lift);
