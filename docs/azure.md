@@ -34,7 +34,6 @@ disturb the MX, `hq`, or Mailgun records when changing the site.
 
 ```bash
 test -f index.html
-test -f load-ronin.html
 test -f vpn_tailscale/index.html
 test -f tmux_serve/index.html
 test -f explainers/index.html

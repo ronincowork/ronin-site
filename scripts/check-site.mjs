@@ -11,7 +11,6 @@ const ok = (gate) => process.stdout.write(`  ok    ${gate}\n`);
 
 const required = [
   'index.html',
-  'load-ronin.html',
   'vpn_tailscale/index.html',
   'tmux_serve/index.html',
   'explainers/index.html',
