@@ -1,5 +1,4 @@
 @import url('site-scale.css');
-@import url('theme-switch.css');
 /* The website's own rules. Colour comes from ronin-tokens.css (the office's one palette, copied
  * from ronin-cowork public/tokens.css), type and space from site-scale.css. No hand-written values. */
 
@@ -26,11 +25,11 @@ button, input { font: inherit; }
 .eyebrow { margin: 0 0 var(--space-inset); color: var(--kaki-lift); font: 600 var(--site-label)/var(--leading-body) var(--font-mono); letter-spacing: .16em; text-transform: uppercase; }
 .display { max-width: 900px; margin: 0; font: var(--weight-regular) var(--site-display)/var(--site-leading-display) var(--font-ui); letter-spacing: -.02em; text-wrap: balance; }
 .lede { max-width: var(--measure); margin: var(--space-subsection) 0 0; color: var(--muted); font-size: var(--site-lede); line-height: var(--leading-body); }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--space-inset) var(--space-subsection); border: var(--edge) solid var(--line-3); border-radius: var(--radius-small); background: transparent; color: var(--fg-strong); font: 600 var(--site-small)/var(--leading-none) var(--font-mono); text-decoration: none; cursor: pointer; transition: border-color var(--motion-quick), background var(--motion-quick), color var(--motion-quick); }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--space-inset) var(--space-subsection); border: var(--edge) solid var(--line-3); border-radius: var(--radius-large); background: transparent; color: var(--fg-strong); font: 600 var(--site-small)/var(--leading-none) var(--font-mono); text-decoration: none; white-space: nowrap; cursor: pointer; transition: border-color var(--motion-quick), background var(--motion-quick), color var(--motion-quick); }
 .button:hover { border-color: var(--fg-strong); color: var(--fg-strong); }
-/* A main button is ink: it acts on neither an Agent nor a Work Item (japanese_palette.html). */
-.button--primary { border-color: var(--kaki-fill); background: var(--kaki-fill); color: var(--kaki-fill-ink); }
-.button--primary:hover { border-color: var(--kaki-fill-hover); background: var(--kaki-fill-hover); color: var(--kaki-fill-ink); }
+/* The main button wears kakishibu, the office's own main-button colour, so it reads as the one to press. */
+.button--primary { border-color: var(--press-agent); background: var(--press-agent); color: var(--on-strong); }
+.button--primary:hover { border-color: var(--press-agent-hover); background: var(--press-agent-hover); color: var(--on-strong); }
 .section-label { margin: 0; color: var(--muted); font: var(--site-label)/var(--leading-body) var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
 .session-brief { max-width: 920px; margin: 0 0 var(--site-space-block); padding: var(--space-section); border: var(--edge) solid var(--line-2); border-radius: var(--radius-large); }
 .session-brief__head { display: grid; grid-template-columns: 1fr auto; gap: var(--space-subsection); align-items: start; margin-bottom: var(--space-subsection); }
