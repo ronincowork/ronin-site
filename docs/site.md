@@ -97,7 +97,7 @@ The lab may contain rejected studies and private positioning arguments.
 there, then copy the file over this one. `site-scale.css` holds the public pages' own type and
 space roles (larger than the office's); `site.css` holds the site's own rules. Rules read only
 those two files' tokens: no page carries its own palette or hand-written sizes. Every page loads `theme.js`, which sets
-`data-theme` (light or dark, from the device unless the visitor chose) as the palette expects.
+`data-theme` (light or dark, from the device; the site has no switch) as the palette expects.
 The look is the designer's: `samurai_lab/design/STYLE.md`.
 
 Shared tokens do not mean terminal styling everywhere. Public pages use ordinary UI type for
