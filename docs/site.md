@@ -46,8 +46,8 @@ when the laptop closes.
 - **Ronin is not an agent, a harness or a model provider.** The Hosted price covers the VM and
   the Ronin environment. Customers bring their own Claude, Codex and other subscriptions; Ronin's
   API for open-source models is optional and never preferred over them.
-- **Sizes are sold by Agents and plain-language compute**, never CPU or RAM: Ronin $11 / €13 (2 Agents,
-  7 GB, $2 basic operating tokens), Micro $19 / €22 (3–5 Agents, 22 GB, $3), Team $35 / €40 (8–12 Agents, 38 GB, $4), per month, dollars excluding tax and euros including VAT;
+- **Sizes are sold by Agents and plain-language compute**, never CPU or RAM: Ronin $11 (2 Agents,
+  7 GB, $2 basic operating tokens), Micro $19 (3–5 Agents, 22 GB, $3), Team $35 (8–12 Agents, 38 GB, $4), per month excluding VAT;
   extra storage separately.
 - **The Business Lounge owns the account.** Sign-up, sign-in, payment and opening the office live
   at `https://hq.roninhosted.com/`; every "Get Ronin Hosted" and "Sign in" goes there, and the site
