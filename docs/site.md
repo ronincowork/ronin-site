@@ -44,8 +44,8 @@ when the laptop closes.
   Services as tiers. Self-hosted Ronin is the same full product, offered as a smaller second path
   (the open-source repositories).
 - **Ronin is not an agent, a harness or a model provider.** The Hosted price covers the VM and
-  the Ronin environment. Customers bring their own Claude, Codex and other subscriptions; Ronin's
-  API for open-source models is optional and never preferred over them.
+  the Ronin environment. Customers bring their own Claude, Codex and other subscriptions; Ronin
+  Gateway, for other model providers, is one option beside them.
 - **Sizes are sold by Agents and plain-language compute**, never CPU or RAM: Ronin $11 (2 Agents,
   7 GB, $2 basic operating tokens), Micro $19 (3–5 Agents, 22 GB, $3), Team $35 (8–12 Agents, 38 GB, $4), per month excluding VAT;
   extra storage separately.
