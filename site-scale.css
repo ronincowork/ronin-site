@@ -37,6 +37,8 @@
   --measure: 680px;
   --header-height: 76px;
 }
+/* a title's and a lede's lines are near one length, so no word stands alone */
+h1, h2, h3, .display, .lede { text-wrap: balance; }
 :root:not([data-theme='light']) {
   /* dark: the same grain in white, fainter, on the dark ground */
   --site-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85 .55' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .025 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
