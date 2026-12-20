@@ -19,3 +19,6 @@
 .demo-picture { aspect-ratio: 16 / 10; border: var(--edge) solid var(--line-2); }
 @media (max-width: 850px) { .demo-list { grid-auto-flow: row; grid-auto-columns: auto; } .demo .pbs-points { grid-template-columns: 1fr; } }
 .demo-list img.demo-picture { display: block; width: 100%; box-sizing: border-box; object-fit: cover; object-position: top; }
+/* a caption that follows its picture: the phone picture shows at 560px and under */
+.on-phone { display: none; }
+@media (max-width: 560px) { .on-wide { display: none; } .on-phone { display: inline; } }
