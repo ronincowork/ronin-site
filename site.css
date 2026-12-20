@@ -15,31 +15,31 @@ button, input { font: inherit; }
 a:focus-visible { outline-color: currentColor; outline-offset: var(--focus-width); }
 .site-header { min-height: var(--header-height); border-bottom: var(--edge) solid var(--line); }
 .site-header__inner { width: min(var(--page), calc(100% - 40px)); min-height: var(--header-height); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--space-subsection); }
-.brand { display: inline-flex; align-items: center; gap: var(--space-paragraph); color: var(--fg-strong); text-decoration: none; font: 600 var(--site-small)/var(--leading-none) var(--font-mono); letter-spacing: .08em; }
+.brand { display: inline-flex; align-items: center; gap: var(--space-paragraph); color: var(--fg-strong); text-decoration: none; font: var(--weight-bold) var(--site-body)/var(--leading-none) var(--font-ui); letter-spacing: .16em; }
 .brand img { display: block; width: 34px; height: auto; }
 .brand-name { display: inline-flex; gap: var(--space-row); }
 .brand-cowork { color: var(--kaki); }
-.site-nav { display: flex; align-items: center; gap: var(--space-subsection); color: var(--muted); font: var(--site-label)/var(--leading-none) var(--font-mono); }
+.site-nav { display: flex; align-items: center; gap: var(--space-subsection); color: var(--muted); font: var(--site-small)/var(--leading-none) var(--font-ui); }
 .site-nav a { text-decoration: none; }
 .site-nav a:hover { color: var(--fg-strong); }
 .page { width: min(var(--page), calc(100% - 40px)); margin: auto; padding: var(--site-space-block) 0 var(--site-space-page); }
-.eyebrow { margin: 0 0 var(--space-inset); color: var(--kaki-lift); font: 600 var(--site-label)/var(--leading-body) var(--font-mono); letter-spacing: .16em; text-transform: uppercase; }
+.eyebrow { margin: 0 0 var(--space-inset); color: var(--kaki-lift); font: 600 var(--site-label)/var(--leading-body) var(--font-ui); letter-spacing: .16em; text-transform: uppercase; }
 .display { max-width: 900px; margin: 0; font: var(--weight-regular) var(--site-display)/var(--site-leading-display) var(--font-ui); letter-spacing: -.02em; text-wrap: balance; }
 .lede { max-width: var(--measure); margin: var(--space-subsection) 0 0; color: var(--muted); font-size: var(--site-lede); line-height: var(--leading-body); }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--space-inset) var(--space-subsection); border: var(--edge) solid var(--line-3); border-radius: var(--radius-large); background: transparent; color: var(--fg-strong); font: 600 var(--site-small)/var(--leading-none) var(--font-mono); text-decoration: none; white-space: nowrap; cursor: pointer; transition: border-color var(--motion-quick), background var(--motion-quick), color var(--motion-quick); }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--space-inset) var(--space-subsection); border: var(--edge) solid var(--line-3); border-radius: var(--radius-large); background: transparent; color: var(--fg-strong); font: 600 var(--site-small)/var(--leading-none) var(--font-ui); text-decoration: none; white-space: nowrap; cursor: pointer; transition: border-color var(--motion-quick), background var(--motion-quick), color var(--motion-quick); }
 .button:hover { border-color: var(--fg-strong); color: var(--fg-strong); }
 /* The main button wears kakishibu, the office's own main-button colour, so it reads as the one to press. */
 .button--primary { border-color: var(--press-agent); background: var(--press-agent); color: var(--on-strong); }
 .button--primary:hover { border-color: var(--press-agent-hover); background: var(--press-agent-hover); color: var(--on-strong); }
-.section-label { margin: 0; color: var(--muted); font: var(--site-label)/var(--leading-body) var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.section-label { margin: 0; color: var(--muted); font: var(--site-label)/var(--leading-body) var(--font-ui); letter-spacing: .14em; text-transform: uppercase; }
 .session-brief { max-width: 920px; margin: 0 0 var(--site-space-block); padding: var(--space-section); border: var(--edge) solid var(--line-2); border-radius: var(--radius-large); }
 .session-brief__head { display: grid; grid-template-columns: 1fr auto; gap: var(--space-subsection); align-items: start; margin-bottom: var(--space-subsection); }
 .session-brief__head h2 { margin: var(--space-paragraph) 0 0; font: var(--weight-regular) var(--site-heading)/var(--leading-tight) var(--font-ui); }
 .session-brief__head p { max-width: var(--measure); margin: var(--space-inset) 0 0; color: var(--muted); }
-.session-brief__copy { min-width: 62px; border: var(--edge) solid var(--line-3); border-radius: var(--radius-small); background: var(--inset); color: var(--fg-strong); padding: var(--space-paragraph) var(--space-inset); font: var(--site-label) var(--font-mono); cursor: pointer; }
+.session-brief__copy { min-width: 62px; border: var(--edge) solid var(--line-3); border-radius: var(--radius-small); background: var(--inset); color: var(--fg-strong); padding: var(--space-paragraph) var(--space-inset); font: var(--site-label) var(--font-ui); cursor: pointer; }
 .session-brief__copy:hover { border-color: var(--fg-strong); color: var(--fg-strong); }
 .session-brief pre { max-height: 320px; margin: 0; padding: var(--space-subsection); border-radius: var(--radius-small); background: var(--inset); color: var(--fg); font: var(--site-small)/var(--site-leading-body) var(--font-term); white-space: pre-wrap; overflow: auto; }
-.site-footer { width: min(var(--page), calc(100% - 40px)); margin: auto; padding: var(--space-section) 0 var(--site-space-block); border-top: var(--edge) solid var(--line); display: flex; justify-content: space-between; gap: var(--space-subsection); color: var(--muted); font: var(--site-label)/var(--site-leading-body) var(--font-mono); }
+.site-footer { width: min(var(--page), calc(100% - 40px)); margin: auto; padding: var(--space-section) 0 var(--site-space-block); border-top: var(--edge) solid var(--line); display: flex; justify-content: space-between; gap: var(--space-subsection); color: var(--muted); font: var(--site-label)/var(--site-leading-body) var(--font-ui); }
 @media (max-width: 640px) {
   .site-header__inner, .page, .site-footer { width: min(100% - 28px, var(--page)); }
   .brand img { display: block; }
@@ -55,7 +55,7 @@ a:focus-visible { outline-color: currentColor; outline-offset: var(--focus-width
  * while scrolling. Sticky, so it pushes content rather than covering it. */
 .cta-strip { position: sticky; top: 0; z-index: 5; background: var(--site-paper); border-bottom: var(--edge) solid var(--line); }
 .cta-strip__inner { width: min(var(--page), calc(100% - 40px)); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--space-inset); padding: var(--space-paragraph) 0; }
-.cta-strip__label { color: var(--muted); font: 600 var(--site-label)/var(--leading-body) var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.cta-strip__label { color: var(--muted); font: 600 var(--site-label)/var(--leading-body) var(--font-ui); letter-spacing: .14em; text-transform: uppercase; }
 .cta-strip__actions { display: flex; gap: var(--space-paragraph); }
 .cta-strip .button { min-height: 36px; padding: var(--space-paragraph) var(--space-inset); font-size: var(--site-label); }
 @media (max-width: 640px) {
@@ -69,7 +69,7 @@ a:focus-visible { outline-color: currentColor; outline-offset: var(--focus-width
 .command code { display: block; overflow-x: auto; }
 
 /* Shared explainer structure. Individual pages own only the layouts their evidence needs. */
-.explainer-breadcrumbs { margin: 0 0 var(--space-subsection); color: var(--muted); font: var(--site-label)/var(--leading-body) var(--font-mono); }
+.explainer-breadcrumbs { margin: 0 0 var(--space-subsection); color: var(--muted); font: var(--site-label)/var(--leading-body) var(--font-ui); }
 .explainer-breadcrumbs a { color: var(--muted); text-underline-offset: 3px; }
 .explainer-hero { max-width: 920px; margin-bottom: var(--site-space-block); }
 .explainer-section { max-width: 920px; padding: var(--site-space-block) 0; border-top: var(--edge) solid var(--line); }
