@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-20",
+  "posts": [
+    {
+      "id": "p-1",
+      "happening": "h-1",
+      "platform": "instagram",
+      "posted": "2026-12-27",
+      "text": "Between Christmas and New Year, Chamonix puts on its Ice Show. One night only: 29 December. Who's going?",
+      "hashtags": ["chamonix", "alps", "wintertime", "whatsonintheAlps"],
+      "card": {"big": "Chamonix", "date": "29 Dec", "line": "Ice Show, one night only"}
+    }
+  ]
+}
