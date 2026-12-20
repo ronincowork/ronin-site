@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-20",
+  "season": "Winter 2026–27",
+  "regions": [
+    {"id": "chamonix_mont_blanc", "name": "Chamonix–Mont Blanc", "countries": ["France"]}
+  ],
+  "happenings": [
+    {
+      "id": "h-1",
+      "title": "Chamonix Ice Show",
+      "summary": "One night of ice show in Chamonix, between Christmas and New Year.",
+      "kind": "show",
+      "place": "Chamonix",
+      "region": "chamonix_mont_blanc",
+      "country": "France",
+      "from": "2026-12-29",
+      "to": "2026-12-29",
+      "source": {"name": "Chamonix Mont-Blanc tourist office", "url": "https://www.chamonix.com/evenements"},
+      "checked": "2026-12-20"
+    }
+  ]
+}
