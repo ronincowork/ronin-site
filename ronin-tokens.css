@@ -1,4 +1,4 @@
-/* COPY of ronin-cowork public/tokens.css (860e98e4e). Don't edit here: change it there, then copy it over this file. */
+/* COPY of ronin-cowork public/tokens.css (7d96a3f98). Don't edit here: change it there, then copy it over this file. */
 /* This is Ronin's one palette. The website and the Business Lounge carry a copy of this file:
    change it here, then copy it to them with: npm run tokens -- <checkout>... (each repo's team
    commits its copies). */
@@ -54,6 +54,7 @@
      Epic. A head is the deep shade; an edge or mark is the lifted one. Hanada is an edge or mark
      only, never a fill under a label: fills are ai. */
   --agent: var(--kaki);       /* an Agent's edge or mark: 柿色 kaki-iro */
+  --close: var(--agent);      /* the − that closes a panel or a player: its box and its dash */
   --agent-head: #c24c20;      /* an Agent's or Team's head and its main button: 柿渋 kakishibu */
   --agent-line: #84391f;      /* the line under a Team head: kaki-deep */
   --item: #4a9bd4;            /* a Work Item's edge or mark: 縹 hanada */
@@ -216,9 +217,6 @@
   --bar-nav-size: var(--text-heading);
   --bar-value-fg: var(--bar-nav-fg);
   --bar-value-size: var(--bar-nav-size);
-  /* The dynamic island belongs to the application bar, not the Workbench below it. */
-  --bar-place-bg: var(--surface);
-  --bar-place-fg: var(--fg-strong);
 
   /* A HEAD IS THE PLAIN GROUND with one ink line under it, the same in every scope: the ground is plain, and only
      what is on has colour. One set per scope stays, for a skin that wants its own; the workbench switch reads these. */
@@ -226,7 +224,7 @@
   --head-admin-fg: var(--fg-strong);
   --head-admin-muted: var(--muted);
   --head-admin-line: var(--fg-strong);
-  --head-admin-edge: var(--edge);
+  --head-admin-edge: var(--edge-2);
   --head-teams-bg: var(--head-admin-bg);
   --head-teams-fg: var(--head-admin-fg);
   --head-teams-muted: var(--head-admin-muted);
@@ -272,6 +270,7 @@
   /* the least width of a button: on a page, on a small line, and in a group with a long label */
   --button-width: round(var(--text-label) * 8.5, 4px);          /* 120 */
   --button-width-small: round(var(--text-label) * 6.25, 4px);   /* 88 */
+  --button-width-head: calc(var(--control-height-small) * 2);   /* 56  a word among signs in a head: two of their squares */
   --button-width-long: round(var(--text-label) * 12, 4px);      /* 168 */
   /* every stone of a set is one height: Home's Workspaces; Teams and harnesses */
   --stone-height: round(var(--text-label) * 4.5, 4px);          /* 64 */
