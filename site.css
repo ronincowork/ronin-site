@@ -12,6 +12,7 @@ a { color: inherit; }
 button, input { font: inherit; }
 ::selection { background: var(--item-head); color: var(--on-strong); }
 :focus-visible { outline: var(--focus-width) solid var(--focus-ring); outline-offset: var(--focus-offset); }
+a:focus-visible { outline-color: currentColor; outline-offset: var(--focus-width); }
 .site-header { min-height: var(--header-height); border-bottom: var(--edge) solid var(--line); }
 .site-header__inner { width: min(var(--page), calc(100% - 40px)); min-height: var(--header-height); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--space-subsection); }
 .brand { display: inline-flex; align-items: center; gap: var(--space-paragraph); color: var(--fg-strong); text-decoration: none; font: 600 var(--site-small)/var(--leading-none) var(--font-mono); letter-spacing: .08em; }
