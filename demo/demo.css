@@ -1,0 +1,21 @@
+/* The /demo/ pages: the list, and one homepage per application. On top of site.css and explainers/pbs.css. */
+.demo .pbs-hero { margin-bottom: var(--site-space-page); }
+.demo .pbs-hero .lede { margin: var(--space-subsection) 0 var(--space-section); }
+.demo .pbs-section { padding: var(--site-space-page) 0; }
+/* a heading of short sentences breaks between them, not inside one */
+.demo h1 span { display: inline-block; }
+.demo .pbs-points { margin-bottom: 0; }
+.demo p { text-wrap: pretty; }
+.demo .pbs-points p { margin: 0; color: var(--muted); }
+.demo .demo-line { margin: var(--space-section) 0 0; color: var(--fg-strong); font-size: var(--site-lede); }
+.demo-entry { max-width: var(--measure); margin: var(--space-inset) 0 0; color: var(--muted); font-size: var(--site-small); }
+.demo-list { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--space-inset); margin: 0; padding: 0; list-style: none; }
+.demo-list a { display: flex; flex-direction: column; height: 100%; box-sizing: border-box; border: var(--edge) solid var(--line-2); text-decoration: none; }
+.demo-list a:hover { border-color: var(--fg-strong); }
+.demo-list .demo-picture { border: 0; border-bottom: var(--edge) solid var(--line-2); }
+.demo-list h2 { margin: var(--space-subsection) var(--space-subsection) 0; font: 500 var(--site-heading)/var(--leading-tight) var(--font-ui); color: var(--fg-strong); }
+.demo-list p { margin: var(--space-paragraph) var(--space-subsection) var(--space-subsection); color: var(--muted); }
+.demo-list span { margin: auto var(--space-subsection) var(--space-subsection); color: var(--kaki-lift); }
+.demo-picture { aspect-ratio: 16 / 10; border: var(--edge) solid var(--line-2); }
+@media (max-width: 850px) { .demo-list { grid-auto-flow: row; grid-auto-columns: auto; } .demo .pbs-points { grid-template-columns: 1fr; } }
+.demo-list img.demo-picture { display: block; width: 100%; box-sizing: border-box; object-fit: cover; object-position: top; }
