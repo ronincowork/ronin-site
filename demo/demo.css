@@ -11,7 +11,7 @@
 @media (max-width: 850px) { .demo .pbs-points { grid-template-columns: 1fr; } }
 /* a caption that follows its picture: the phone picture shows at 560px and under */
 .on-phone { display: none; }
-@media (max-width: 560px) { .on-wide { display: none; } .on-phone { display: inline; } figure.on-phone { display: block; } }
+@media (max-width: 560px) { .on-wide { display: none; } .on-phone { display: inline; } }
 /* the list: one small doorway for each application, three across; a new one joins the grid */
 .demo .demo-top { margin-bottom: var(--site-space-block); }
 .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-inset); margin: 0; padding: 0; list-style: none; }
