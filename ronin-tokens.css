@@ -1,4 +1,4 @@
-/* COPY of ronin-cowork public/tokens.css (7d96a3f98). Don't edit here: change it there, then copy it over this file. */
+/* COPY of ronin-cowork public/tokens.css (a31f775b4). Don't edit here: change it there, then copy it over this file. */
 /* This is Ronin's one palette. The website and the Business Lounge carry a copy of this file:
    change it here, then copy it to them with: npm run tokens -- <checkout>... (each repo's team
    commits its copies). */
@@ -8,13 +8,14 @@
 @layer base {
 /* THE TYPEFACE ships with Ronin (brand/fonts: OFL; English and the languages of western Europe, € quotes dashes arrows).
    Its Polish letters are ours. What it lacks, such as Czech č, comes from 'Ronin fallback', a face of the device's own drawn at its height.
-   Its own box is half as tall again as its letters: the overrides make it 1.2, so words sit in the middle of a button and
-   a y is never cut. */
-@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 400; font-display: swap; ascent-override: 96%; descent-override: 24%; line-gap-override: 0%; src: url(brand/fonts/zen-kaku-gothic-new-400.woff2) format('woff2'); }
-@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 500; font-display: swap; ascent-override: 96%; descent-override: 24%; line-gap-override: 0%; src: url(brand/fonts/zen-kaku-gothic-new-500.woff2) format('woff2'); }
-@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 700; font-display: swap; ascent-override: 96%; descent-override: 24%; line-gap-override: 0%; src: url(brand/fonts/zen-kaku-gothic-new-700.woff2) format('woff2'); }
-@font-face { font-family: 'Ronin fallback'; font-weight: 400 500; size-adjust: 93%; ascent-override: 103%; descent-override: 26%; line-gap-override: 0%; src: local('Helvetica Neue'), local('Arial'), local('Roboto'), local('Liberation Sans'); }
-@font-face { font-family: 'Ronin fallback'; font-weight: 700; size-adjust: 93%; ascent-override: 103%; descent-override: 26%; line-gap-override: 0%; src: local('Helvetica Neue Bold'), local('Arial Bold'), local('Roboto Bold'), local('Liberation Sans Bold'); }
+   Its lines are 1.2 of its size, set in the files themselves, as Safari ignores ascent-override (samurai_lab
+   design/typeface/line_height.py): words sit in the middle of a button and a y is never cut. Changed files get a new
+   number in their names, so no browser keeps the old ones. */
+@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 400; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-2-400.woff2) format('woff2'); }
+@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 500; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-2-500.woff2) format('woff2'); }
+@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 700; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-2-700.woff2) format('woff2'); }
+@font-face { font-family: 'Ronin fallback'; font-weight: 400 500; size-adjust: 93%; src: local('Helvetica Neue'), local('Arial'), local('Roboto'), local('Liberation Sans'); }
+@font-face { font-family: 'Ronin fallback'; font-weight: 700; size-adjust: 93%; src: local('Helvetica Neue Bold'), local('Arial Bold'), local('Roboto Bold'), local('Liberation Sans Bold'); }
 
 /* letters stand at their own widths, not at whole pixels, on Linux too; the terminal keeps its grid */
 :root, button, input, select, textarea { text-rendering: geometricPrecision; }
