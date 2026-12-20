@@ -3,12 +3,255 @@
   "posts": [
     {
       "id": "p-1",
-      "happening": "h-1",
+      "happening": "h-7",
       "platform": "instagram",
-      "posted": "2026-12-27",
+      "posted": "2026-12-19",
       "text": "Between Christmas and New Year, Chamonix puts on its Ice Show. One night only: 29 December. Who's going?",
-      "hashtags": ["chamonix", "alps", "wintertime", "whatsonintheAlps"],
-      "card": {"big": "Chamonix", "date": "29 Dec", "line": "Ice Show, one night only"}
+      "hashtags": [
+        "chamonix",
+        "iceshow",
+        "alps",
+        "whatsonintheAlps"
+      ],
+      "card": {
+        "big": "Chamonix",
+        "date": "29 Dec",
+        "line": "Ice Show, one night only"
+      }
+    },
+    {
+      "id": "p-2",
+      "happening": "h-11",
+      "platform": "facebook",
+      "posted": "2026-12-18",
+      "text": "Christmas Eve in Avoriaz: snowman building, hot chestnuts, a Christmas show and fireworks to finish.",
+      "hashtags": [
+        "avoriaz",
+        "christmas",
+        "fireworks",
+        "portesdusoleil"
+      ],
+      "card": {
+        "big": "Avoriaz",
+        "date": "24 Dec",
+        "line": "Christmas show and fireworks"
+      }
+    },
+    {
+      "id": "p-3",
+      "happening": "h-15",
+      "platform": "instagram",
+      "posted": "2026-12-16",
+      "text": "Snowboxx is back in Avoriaz for its 13th edition. A week of skiing, snowboarding, concerts and après-ski. Who's in?",
+      "hashtags": [
+        "snowboxx",
+        "avoriaz",
+        "festival",
+        "apresski"
+      ],
+      "card": {
+        "big": "Avoriaz",
+        "date": "13–20 Mar",
+        "line": "Snowboxx, 13th edition"
+      }
+    },
+    {
+      "id": "p-4",
+      "happening": "h-23",
+      "platform": "instagram",
+      "posted": "2026-12-17",
+      "text": "Val d'Isère's ski instructors come down by torchlight on 29 December, with fireworks, a DJ and mulled wine.",
+      "hashtags": [
+        "valdisere",
+        "torchlight",
+        "fireworks",
+        "alps"
+      ],
+      "card": {
+        "big": "Val d'Isère",
+        "date": "29 Dec",
+        "line": "Torches and fireworks"
+      }
+    },
+    {
+      "id": "p-5",
+      "happening": "h-22",
+      "platform": "facebook",
+      "posted": "2026-12-20",
+      "text": "Christmas Day in Courchevel 1850: the ESF torchlit descent, followed by Father Christmas himself.",
+      "hashtags": [
+        "courchevel",
+        "torchlit",
+        "christmas",
+        "3vallees"
+      ],
+      "card": {
+        "big": "Courchevel 1850",
+        "date": "25 Dec",
+        "line": "Father Christmas on the slopes"
+      }
+    },
+    {
+      "id": "p-6",
+      "happening": "h-34",
+      "platform": "facebook",
+      "posted": "2026-12-15",
+      "text": "The Refuge des Écrins winter room is open every day, unguarded, until 14 March. Heading up this winter?",
+      "hashtags": [
+        "ecrins",
+        "refuge",
+        "skitouring",
+        "alps"
+      ],
+      "card": {
+        "big": "Refuge des Écrins",
+        "date": "29 Sep–14 Mar",
+        "line": "Winter room open daily"
+      }
+    },
+    {
+      "id": "p-7",
+      "happening": "h-36",
+      "platform": "instagram",
+      "posted": "2026-12-19",
+      "text": "Torchlit descents from the Médran gondola in Verbier, on Wednesday 23 and Wednesday 30 December.",
+      "hashtags": [
+        "verbier",
+        "torchlight",
+        "valais",
+        "switzerland"
+      ],
+      "card": {
+        "big": "Verbier",
+        "date": "23 & 30 Dec",
+        "line": "Torchlit descents"
+      }
+    },
+    {
+      "id": "p-8",
+      "happening": "h-52",
+      "platform": "instagram",
+      "posted": "2026-12-16",
+      "text": "Thursday nights on the Eggli: night skiing on the floodlit Schopfen piste, fondue in the Berghaus, then après-ski with a DJ. Fondue first or skiing first?",
+      "hashtags": [
+        "gstaad",
+        "fondue",
+        "nightskiing",
+        "apresski"
+      ],
+      "card": {
+        "big": "Gstaad",
+        "date": "7 Jan–25 Feb",
+        "line": "Ski, fondue, après"
+      }
+    },
+    {
+      "id": "p-9",
+      "happening": "h-54",
+      "platform": "facebook",
+      "posted": "2026-12-14",
+      "text": "The Lauberhorn ski races are on in Wengen, 15–17 January.",
+      "hashtags": [
+        "lauberhorn",
+        "wengen",
+        "skiracing",
+        "jungfrauregion"
+      ],
+      "card": {
+        "big": "Wengen",
+        "date": "15–17 Jan",
+        "line": "Lauberhorn ski races"
+      }
+    },
+    {
+      "id": "p-10",
+      "happening": "h-68",
+      "platform": "facebook",
+      "posted": "2026-12-20",
+      "text": "See out the old year with a torchlight walk around Lake St. Moritz on New Year's Eve.",
+      "hashtags": [
+        "stmoritz",
+        "torchlight",
+        "newyearseve",
+        "engadin"
+      ],
+      "card": {
+        "big": "St. Moritz",
+        "date": "31 Dec",
+        "line": "Night of Light"
+      }
+    },
+    {
+      "id": "p-11",
+      "happening": "h-79",
+      "platform": "instagram",
+      "posted": "2026-12-18",
+      "text": "On 30 December Courmayeur's ski instructors carry torches down the slopes and exchange greetings. A tradition under Mont Blanc.",
+      "hashtags": [
+        "courmayeur",
+        "torchlight",
+        "valledaosta",
+        "montblanc"
+      ],
+      "card": {
+        "big": "Courmayeur",
+        "date": "30 Dec",
+        "line": "Instructors' torchlight procession"
+      }
+    },
+    {
+      "id": "p-12",
+      "happening": "h-91",
+      "platform": "facebook",
+      "posted": "2026-12-17",
+      "text": "Ski from hut to hut tasting wine in Alta Badia: the Sommelier on the Slopes, first date 19 January. Red or white?",
+      "hashtags": [
+        "altabadia",
+        "wine",
+        "dolomites",
+        "skitour"
+      ],
+      "card": {
+        "big": "Alta Badia",
+        "date": "19 Jan",
+        "line": "Sommelier on the Slopes"
+      }
+    },
+    {
+      "id": "p-13",
+      "happening": "h-98",
+      "platform": "instagram",
+      "posted": "2026-12-15",
+      "text": "Teams of two, one night, the whole Sellaronda: the Skimarathon is on 19 March.",
+      "hashtags": [
+        "sellaronda",
+        "skimo",
+        "dolomites",
+        "valgardena"
+      ],
+      "card": {
+        "big": "Sellaronda",
+        "date": "19 Mar",
+        "line": "Night ski-mo race"
+      }
+    },
+    {
+      "id": "p-14",
+      "happening": "h-105",
+      "platform": "facebook",
+      "posted": "2026-12-14",
+      "text": "The Transcavallo, a La Grande Course ski-mountaineering race, is at Alpago / Piancavallo on 28 February.",
+      "hashtags": [
+        "transcavallo",
+        "skimo",
+        "piancavallo",
+        "grandecourse"
+      ],
+      "card": {
+        "big": "Piancavallo",
+        "date": "28 Feb",
+        "line": "La Grande Course race"
+      }
     }
   ]
 }
