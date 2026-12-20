@@ -8,7 +8,6 @@
 .demo p { text-wrap: pretty; }
 .demo .pbs-points p { margin: 0; color: var(--muted); }
 .demo .demo-line { margin: var(--space-section) 0 0; color: var(--fg-strong); font-size: var(--site-lede); }
-.demo-entry { max-width: var(--measure); margin: var(--space-inset) 0 0; color: var(--muted); font-size: var(--site-small); }
 @media (max-width: 850px) { .demo .pbs-points { grid-template-columns: 1fr; } }
 /* a caption that follows its picture: the phone picture shows at 560px and under */
 .on-phone { display: none; }
