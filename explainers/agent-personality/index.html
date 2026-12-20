@@ -96,6 +96,11 @@
     .profile p { margin: 0; color: var(--muted); font-size: var(--site-small); }
     .claim-ladder { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--edge); margin: var(--space-section) 0; border: var(--edge) solid var(--line-2); background: var(--line-2); }
     .claim { padding: var(--space-section); background: var(--site-paper); }
+    .load-profile { max-width: 920px; margin: var(--space-section) 0; }
+    .load-row { display: grid; grid-template-columns: 120px 1fr 1fr; gap: var(--space-subsection); padding: var(--space-inset) 0; border-top: var(--edge) solid var(--line); }
+    .load-row b { color: var(--fg-strong); }
+    .load-row span { color: var(--muted); }
+    @media (max-width: 560px) { .load-row { grid-template-columns: 1fr; gap: var(--space-row); } }
     .claim b { display: block; color: var(--fg-strong); }
     .claim span { color: var(--muted); font-size: var(--site-small); }
     .transcript { max-width: 900px; margin: var(--site-space-block) 0; border: var(--edge) solid var(--line-2); }
