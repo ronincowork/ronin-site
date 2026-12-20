@@ -37,6 +37,8 @@
   --measure: 680px;
   --header-height: 76px;
 }
+/* the mark in a page is the page's orange, light or dark: the file gives the shape, --kaki the colour */
+.brand img { background: var(--kaki); object-position: -999px 0; -webkit-mask: url(/nin-mark.svg) center / contain no-repeat; mask: url(/nin-mark.svg) center / contain no-repeat; }
 /* a title's and a lede's lines are near one length, so no word stands alone */
 h1, h2, h3, .display, .lede { text-wrap: balance; }
 :root:not([data-theme='light']) {
