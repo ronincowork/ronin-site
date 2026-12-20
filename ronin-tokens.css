@@ -1,4 +1,4 @@
-/* COPY of ronin-cowork public/tokens.css (a31f775b4). Don't edit here: change it there, then copy it over this file. */
+/* COPY of ronin-cowork public/tokens.css (c05e65137). Don't edit here: change it there, then copy it over this file. */
 /* This is Ronin's one palette. The website and the Business Lounge carry a copy of this file:
    change it here, then copy it to them with: npm run tokens -- <checkout>... (each repo's team
    commits its copies). */
@@ -11,9 +11,9 @@
    Its lines are 1.2 of its size, set in the files themselves, as Safari ignores ascent-override (samurai_lab
    design/typeface/line_height.py): words sit in the middle of a button and a y is never cut. Changed files get a new
    number in their names, so no browser keeps the old ones. */
-@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 400; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-2-400.woff2) format('woff2'); }
-@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 500; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-2-500.woff2) format('woff2'); }
-@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 700; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-2-700.woff2) format('woff2'); }
+@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 400; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-3-400.woff2) format('woff2'); }
+@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 500; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-3-500.woff2) format('woff2'); }
+@font-face { font-family: 'Zen Kaku Gothic New'; font-weight: 700; font-display: swap; src: url(brand/fonts/zen-kaku-gothic-new-3-700.woff2) format('woff2'); }
 @font-face { font-family: 'Ronin fallback'; font-weight: 400 500; size-adjust: 93%; src: local('Helvetica Neue'), local('Arial'), local('Roboto'), local('Liberation Sans'); }
 @font-face { font-family: 'Ronin fallback'; font-weight: 700; size-adjust: 93%; src: local('Helvetica Neue Bold'), local('Arial Bold'), local('Roboto Bold'), local('Liberation Sans Bold'); }
 
@@ -281,6 +281,8 @@
   --space-row: round(var(--space-paragraph) / 3, 4px);          /* 4   inside a piece: a label and its field, the rows of a list */
   --space-subsection: calc(var(--space-paragraph) * 2);         /* 24  the sections of one thing */
   --space-section: calc(var(--space-paragraph) * 4);            /* 48  the things on a page */
+  /* a panel's head with its rule, the same with and without a button: the button, 6 clear of it above and below */
+  --head-height: calc(var(--control-height-small) + var(--space-paragraph) + var(--edge-2)); /* 42 */
 }
 
 :root[data-theme='light'] {
