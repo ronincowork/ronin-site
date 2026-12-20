@@ -33,7 +33,7 @@
 /* Three ways: numbered because the list is closed and ordered by how much it touches. */
 .ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-inset); margin: var(--space-section) 0 0; padding: 0; list-style: none; counter-reset: way; }
 .ways li { counter-increment: way; position: relative; padding: var(--space-subsection) var(--space-subsection) var(--space-subsection) var(--site-space-block); border: var(--edge) solid var(--line-2); border-radius: var(--radius-large); color: var(--muted); }
-.ways li::before { content: counter(way, decimal-leading-zero); position: absolute; left: 18px; top: 22px; color: var(--kaki-lift); font: 600 var(--site-label) var(--font-mono); }
+.ways li::before { content: counter(way, decimal-leading-zero); position: absolute; left: 18px; top: 22px; color: var(--kaki-lift); font: 600 var(--site-label) var(--font-ui); }
 .ways strong { display: block; margin-bottom: var(--space-row); color: var(--fg-strong); font-size: var(--site-body); }
 
 /* Is / isn't: one table, the point of the page. */
@@ -41,10 +41,10 @@
 .isnt table { width: 100%; min-width: 620px; border-collapse: collapse; }
 .isnt th, .isnt td { padding: var(--space-inset) var(--space-subsection); border-bottom: var(--edge) solid var(--line-2); vertical-align: top; text-align: left; color: var(--muted); }
 .isnt thead th { padding-top: 0; color: var(--fg-strong); font: 600 var(--site-small) var(--font-ui); border-bottom: var(--edge-2) solid var(--line-3); }
-.isnt thead th small { display: block; margin-top: var(--space-row); font: var(--site-label) var(--font-mono); letter-spacing: .1em; text-transform: uppercase; }
+.isnt thead th small { display: block; margin-top: var(--space-row); font: var(--site-label) var(--font-ui); letter-spacing: .1em; text-transform: uppercase; }
 .isnt thead th.is small { color: var(--ok); }
 .isnt thead th.not small { color: var(--kaki); }
-.isnt tbody th { width: 20%; font: 600 var(--site-label) var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); padding-top: var(--space-subsection); }
+.isnt tbody th { width: 20%; font: 600 var(--site-label) var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); padding-top: var(--space-subsection); }
 .isnt tr:last-child td, .isnt tr:last-child th { border-bottom: 0; }
 
 /* An ack, as the Agent sees it. */
