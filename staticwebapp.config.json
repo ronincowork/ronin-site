@@ -11,6 +11,16 @@
       "statusCode": 301
     },
     {
+      "route": "/demo",
+      "redirect": "/applications/",
+      "statusCode": 301
+    },
+    {
+      "route": "/demo/",
+      "redirect": "/applications/",
+      "statusCode": 301
+    },
+    {
       "route": "/wip/*",
       "statusCode": 404
     }

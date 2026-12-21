@@ -34,6 +34,7 @@
     .control{display:grid;grid-template-columns:1fr 1fr;gap:var(--site-space-block);align-items:start}.control h2{font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);margin:var(--space-paragraph) 0 var(--space-subsection)}.facts{border-top:var(--edge) solid var(--line)}.fact{display:grid;grid-template-columns:160px 1fr;gap:var(--space-subsection);padding:var(--space-subsection) 0;border-bottom:var(--edge) solid var(--line)}.fact b{font-size:var(--site-small)}.fact span{font-size:var(--site-small);color:var(--muted)}
     .closing-page{min-height:calc(100svh - var(--header-height));display:flex;flex-direction:column}.final{padding:var(--site-space-block) 0;background:var(--inset);flex:1;display:flex;align-items:center}.closing-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--site-space-block)}.closing-option{display:flex;flex-direction:column}.closing-option h2{font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);margin:var(--space-paragraph) 0 var(--space-inset)}.closing-option p{font-size:var(--site-body);color:var(--muted);margin:0;max-width:510px}.closing-option .actions{margin-top:auto;padding-top:var(--space-section)}footer{scroll-snap-align:end;background:var(--site-band-bg);color:var(--site-band-fg);border-top:var(--edge) solid var(--site-band-line);padding:var(--space-section) 0}.footer{display:flex;justify-content:space-between;gap:var(--space-subsection);font-size:var(--site-label);opacity:.85}.footer a{color:var(--site-band-fg)}
     @media(max-width:850px){html{scroll-snap-type:none}#why,#work,#your-work,#pricing,.closing-page,.hero{min-height:0}.hero{padding:var(--site-space-block) 0}.links>a:not(.button){display:none}.credits-grid,.closing-grid,.control,.integrations{grid-template-columns:1fr}.credits-grid,.closing-grid{gap:var(--space-section)}.pricing-head{display:block}.pricing-head p{margin-top:var(--space-subsection)}.integration-list{justify-content:flex-start}.use-grid,.value-grid{grid-template-columns:1fr 1fr}.intro{grid-template-columns:1fr}.usp-grid{grid-template-columns:1fr}}
+    .how-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-section);margin-top:var(--space-section)}.how-shot{margin:0}.how-shot--wide{grid-column:1/-1}.how-shot img,.how-gap{display:block;width:100%;height:auto;border:var(--edge) solid var(--line)}.how-gap{display:grid;place-items:center;aspect-ratio:16/10;color:var(--muted)}.how-shot figcaption{margin-top:var(--space-row);color:var(--muted);font-size:var(--site-small)}@media(max-width:850px){.how-grid{grid-template-columns:1fr}}
     .phone-only{display:none}@media(max-width:560px){.phone-only{display:inline}.included-bar,.value-grid,.mode ul,.mode p,.usp p,.use p,.integrations p,.credits p,.own-servers{display:none}html{scroll-padding-top:66px}.wrap{width:min(100% - 26px,1180px)}.price-grid,.use-grid,.value-grid,.modes{grid-template-columns:1fr}.fact{grid-template-columns:1fr;gap:var(--space-row)}section,.pricing,.credits,.final{padding:var(--site-space-page) 0}.nav{height:66px}.actions .button{width:100%}.brand span{font-size:var(--site-label)}.hero{padding:var(--site-space-block) 0}h1{margin-bottom:var(--space-subsection)}.hero{padding-bottom:var(--site-space-page)}.intro{gap:var(--space-inset);margin-bottom:var(--space-section)}.intro p{font-size:var(--site-body)}.usp-grid{gap:var(--space-subsection)}.usp{min-height:0;padding:var(--space-subsection)}.usp em{top:var(--space-inset);right:var(--space-subsection);font-size:var(--site-heading)}.usp h3{margin:var(--space-inset) 0 0;font-size:var(--site-lede)}.usp p{margin:0}.mode{padding:var(--space-section) var(--space-subsection)}.mode h3{margin:var(--space-inset) 0}.use-grid{gap:0}.use{padding:var(--space-subsection) 0 var(--space-section)}.use h3{margin:0 0 var(--space-paragraph)}.use p{margin:0}.integrations{padding:var(--space-subsection)}.value-card{padding:var(--space-inset) 0}.closing-grid{gap:var(--site-space-block)}.closing-option .actions{padding-top:var(--space-subsection)}.footer{flex-direction:column;gap:var(--space-paragraph)}}
   </style>
 </head>
@@ -42,8 +43,8 @@
     <div class="wrap nav">
       <a class="brand" href="#top"><img src="/nin-mark.svg" alt="" /><span>RONIN</span></a>
       <nav class="links" aria-label="Primary">
-        <a href="#why">Why Ronin</a><a href="#work">How you work</a><a href="#your-work">Your Work</a><a href="#pricing">Pricing</a>
-        <a class="button button--red" href="https://hq.roninhosted.com/">Get started</a>
+        <a href="/features/">Features</a><a href="/applications/">Applications</a><a href="/explainers/">Explainers</a>
+        <a class="button button--red" href="#hosted">Get Ronin Hosted</a>
       </nav>
     </div>
   </header>
@@ -56,6 +57,19 @@
           <p class="lede"><strong>Ronin is the working environment for managing your team of agents, wherever you are.</strong></p>
           <div class="actions"><a class="button button--red" href="https://hq.roninhosted.com/">Get Ronin Hosted</a></div>
           <p class="micro">Keep your agents working with no model provider lock&#8209;in.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>How Ronin works</h2>
+        <div class="how-grid">
+          <figure class="how-shot how-shot--wide"><div class="how-gap">[picture 1]</div><figcaption>[caption]</figcaption></figure>
+          <figure class="how-shot"><div class="how-gap">[picture 2]</div><figcaption>[caption]</figcaption></figure>
+          <figure class="how-shot"><div class="how-gap">[picture 3]</div><figcaption>[caption]</figcaption></figure>
+          <figure class="how-shot"><div class="how-gap">[picture 4]</div><figcaption>[caption]</figcaption></figure>
+          <figure class="how-shot"><div class="how-gap">[picture 5]</div><figcaption>[caption]</figcaption></figure>
         </div>
       </div>
     </section>
