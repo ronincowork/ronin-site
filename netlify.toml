@@ -47,16 +47,9 @@
   status = 301
   force = true
 
-# What's on in the Alps is its own Netlify site, deployed by the app's office; shown here under our address.
+# The Alps Action Heat Map is its own Netlify site (pages and /api/data), deployed by the app's office; shown here under our address.
 [[redirects]]
-  from = "/demo/patagonia/whats-on/*"
-  to = "https://whats-on-alps.netlify.app/:splat"
+  from = "/demo/patagonia/heat-map/*"
+  to = "https://alps-action-heat-map.netlify.app/:splat"
   status = 200
-  force = true
-
-# The posts page moved into that site.
-[[redirects]]
-  from = "/demo/patagonia/posts/*"
-  to = "/demo/patagonia/whats-on/posts/"
-  status = 301
   force = true
