@@ -15,7 +15,7 @@
 /* the list: one small doorway for each application, three across; a new one joins the grid */
 .demo .demo-top { margin-bottom: var(--site-space-block); }
 .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-inset); margin: 0; padding: 0; list-style: none; }
-.doors a { display: flex; align-items: center; gap: var(--space-subsection); height: 100%; box-sizing: border-box; border: var(--edge) solid var(--line-2); color: var(--muted); text-decoration: none; }
+.doors a, .doors .door { display: flex; align-items: center; gap: var(--space-subsection); height: 100%; box-sizing: border-box; border: var(--edge) solid var(--line-2); color: var(--muted); text-decoration: none; }
 .doors a:hover { border-color: var(--fg-strong); }
 .doors img { flex: none; display: block; width: 96px; height: 96px; align-self: flex-start; }
 .doors span { padding-right: var(--space-inset); text-wrap: balance; line-height: var(--leading-body); }
