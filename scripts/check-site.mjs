@@ -21,7 +21,7 @@ const required = [
   'explainers/public-content.json',
   'assets/workbench/workbench-desktop.webp',
   'assets/workbench/workbench-narrow.webp',
-  'staticwebapp.config.json',
+  'netlify.toml',
   'ronin-tokens.css',
   'site-shell.js',
   'nin-mark.svg',
