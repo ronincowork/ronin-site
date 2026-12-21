@@ -1,5 +1,4 @@
-# Netlify: the site as it is, no build. The same rules as staticwebapp.config.json (Azure),
-# which stays until Azure is taken down.
+# Netlify: the site as it is, no build. The site's only hosting configuration.
 [build]
   publish = "."
 

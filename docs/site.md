@@ -114,7 +114,7 @@ Keep production static and inspectable: HTML, CSS, and local assets. Add no fram
 system, analytics, account gate, or external asset request without a decision that changes this
 document first.
 
-The one piece of hosting configuration is `staticwebapp.config.json`. It returns 404 for
+The one piece of hosting configuration is `netlify.toml`. It returns 404 for
 `/wip/*` so working documents committed to the repository are never publicly served (owner,
 2026-08-22). It also carries permanent redirects for retired explainer
 routes, currently `/explainers/checkouts-and-worktrees/` → `/explainers/ronin-worktrees/`
