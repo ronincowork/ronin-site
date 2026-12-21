@@ -10,7 +10,7 @@ screens belong to the installed local application, not this public domain. Keep 
 hosting shape simple; do not build a framework or content system around it.
 
 The site is deliberately static HTML, CSS, JavaScript, and SVG, with no application server,
-database, client framework, tracking script, or runtime dependency. Azure Static Web Apps serves
+database, client framework, tracking script, or runtime dependency. Netlify serves
 the `master` branch. Work lands on `dev`; reviewed releases merge from `dev` to `master`.
 
 ## Local preview
