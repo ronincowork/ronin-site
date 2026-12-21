@@ -9,6 +9,9 @@
   <style>
     .apps .pbs-hero{margin-bottom:var(--site-space-page)}
     #run .doors{margin-top:var(--space-section)}
+    .apps .why-points{grid-template-columns:repeat(4,minmax(0,1fr))}
+    @media(max-width:1100px){.apps .why-points{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:850px){.apps .why-points{grid-template-columns:1fr}}
     .apps .pbs-hero .lede{margin:var(--space-subsection) 0 var(--space-section)}
     .apps .pbs-section{padding:var(--site-space-page) 0}
     .apps .pbs-points li p{margin:0;color:var(--muted)}
@@ -35,14 +38,16 @@
 
     <section class="pbs-section">
       <h2>Why build it on Ronin</h2>
-      <ul class="pbs-points">
-        <li><strong>'My client won't learn new software.'</strong><p>They talk to their assistant, and it gets done.</p></li>
-        <li><strong>'It has to be theirs, and private.'</strong><p>Their own machine, walled off from everyone else.</p></li>
-        <li><strong>'This job takes someone hours.'</strong><p>An agent trained for it does it, and keeps going when you log off.</p></li>
-        <li><strong>'Their customers need a way in.'</strong><p>Pages and a portal made for that business.</p></li>
-        <li><strong>'Some details can't go near AI.'</strong><p>Names and private details are kept outside, where no agent can reach them.</p></li>
-        <li><strong>'Nobody has time to watch it.'</strong><p>It works on its own, every morning or every Monday, and reports back.</p></li>
+      <ul class="pbs-points why-points">
+        <li><strong>One assistant to talk to.</strong><p>Your client just asks. It does the work, or hands it to the agents behind it, and answers.</p></li>
+        <li><strong>Their own machine.</strong><p>One client, one always-on machine, walled off from everyone else. Build it, then hand it over.</p></li>
+        <li><strong>Agents trained for the job.</strong><p>You train an agent to do the job your client needs: the estimate, the bookings, the weekly report.</p></li>
+        <li><strong>Work on a calendar.</strong><p>Scheduled work runs on its own: every morning, every Monday, before each tour.</p></li>
+        <li><strong>Pages for the job.</strong><p>An easy portal, forms and dashboard for your client, and optional portal for their customers.</p></li>
+        <li><strong>Data kept on the machine.</strong><p>The work's own records stay in the office: orders, messages, files.</p></li>
+        <li><strong>Private data kept outside.</strong><p>Confidential details stored off the machine in a dedicated secure data store, out of the agents' reach.</p></li>
       </ul>
+      <p class="demo-line">You build and control the environment and the client gets their work done.</p>
     </section>
 
     <section class="pbs-section" id="run">
