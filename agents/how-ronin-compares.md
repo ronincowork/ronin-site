@@ -2,6 +2,8 @@
 
 What Ronin is: your own always-on cloud machine where teams of AI agents work, on the Claude Code, Codex and other subscriptions you already have, run from a browser or phone; and the way to hand what you build to clients as offices of their own.
 
+## Why is this different?
+
 | Option | What it is | Same as Ronin | Where Ronin is better |
 |---|---|---|---|
 | Claude Code on its own | Anthropic's terminal agent, with background subagents; its cloud sessions run with the laptop closed (Pro/Max) | Same agent and subscription | A machine that stays yours (cloud sessions are short-lived and pause when idle); Codex and others in the same team; work items that last |
@@ -15,13 +17,21 @@ What Ronin is: your own always-on cloud machine where teams of AI agents work, o
 | A DIY agent factory | Your own scripts orchestrating many agents | A lead splits work, helpers build, another AI checks | Built in, nothing to wire up or keep running; steer from a chat on your phone |
 | Cloud coding agents (Devin and the like) | A hosted agent that takes tickets and opens pull requests. No hosted agent takes your Claude subscription; Devin takes a ChatGPT plan, on top of a Devin plan | Takes work and hands it back, including from Jira | Your Claude and ChatGPT plans both work, on your own machine |
 
-## Why Ronin
+## Why is this better?
 
 1. **Your machine, always on:** agents keep working when you close the laptop.
 2. **Any agent, your subscriptions:** Claude, Codex and more side by side, no lock-in to one company.
 3. **Teams, not one agent:** a lead splits the work, others build and check, tracked as work items.
 4. **Ready, not a project:** nothing to install or maintain; run it from your phone.
 5. **Build once, hand it off:** build in your office, roll it out to each client as their own office, running in production and updated from yours, without building your own deployment.
+6. **One office per client or project:** each office is its own machine. One office's agents can't see another office's work.
+
+## When something else fits better
+
+- **One coding task handed back as a pull request:** Claude Code's cloud sessions or Codex cloud tasks are enough.
+- **A personal assistant on WhatsApp or Telegram, on your own computer:** OpenClaw.
+- **One account to call many models from your own code:** OpenRouter (Ronin can use it too).
+- **A single agent doing a task end to end, without choosing agents:** Manus.
 
 More: [What is Ronin](https://www.roninhosted.com/agents/what-is-ronin.md) · [How it fits together](https://www.roninhosted.com/agents/how-it-fits-together.md) · [Pricing](https://www.roninhosted.com/agents/pricing.md)
 
