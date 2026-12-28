@@ -22,7 +22,7 @@ A developer builds an application in their own office, with their Agents. It run
 
 - **Each client office runs on its own.** The application does the work there, with nobody who built it present.
 - **Updates come from the developer.** The developer publishes a new version from their own office, then puts it on each client office from the Business Lounge. An office that is not updated stays on its version.
-- **The developer's office can open a client office, one way only,** once both sides allow it: the client office switches on **Incoming Offices** in its Settings, and the developer ticks that office under **Linked Offices** in the Business Lounge. The developer can then see, fix and change things there; fixes go into a new version of the application.
+- **The developer's office can open a client office, one way only,** once both sides allow it: the developer adds a linkage from their office to that one under **Office Linkages**, on the Business Lounge's **Desk** (one way, parent to child), and the client office switches on **Incoming Offices** in its Settings. The developer can then see, fix and change things there; fixes go into a new version of the application.
 - **Clients never see each other's offices,** or the developer's office.
 - **Rent for each office is billed from the Business Lounge.**
 
