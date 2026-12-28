@@ -1,4 +1,4 @@
-/* COPY of ronin-cowork public/tokens.css (c05e65137). Don't edit here: change it there, then copy it over this file. */
+/* COPY of ronin-cowork public/tokens.css (6e071a5b1). Don't edit here: change it there, then copy it over this file. */
 /* This is Ronin's one palette. The website and the Business Lounge carry a copy of this file:
    change it here, then copy it to them with: npm run tokens -- <checkout>... (each repo's team
    commits its copies). */
@@ -70,6 +70,7 @@
   /* A MAIN BUTTON TAKES THE COLOUR OF WHAT IT ACTS ON: kakishibu on an Agent (Launch, Chat), ai
      on a Work Item (Promote, Open), ink for anything else (Enter, Save). One solid per view. */
   --press: #f4f1ea;
+  --button-fill: color-mix(in srgb, var(--fg-strong) 11%, var(--surface)); /* a plain button: a step off the ground, no wall (owner, 28 Dec) */
   --press-fg: var(--surface);
   --press-hover: color-mix(in srgb, var(--press) 86%, var(--surface));
   --press-agent: var(--agent-head);
@@ -176,6 +177,7 @@
 
   /* horizontal and inside; the spaces between things one under another are worked out below */
   --space-inline: 8px;       /* things on one line */
+  --scroll-room: 12px;       /* Safari's overlay scroll bar is drawn over a scrolling place's content: what stands at its right end keeps this clear */
   --space-inset: 12px;       /* inside a panel or card */
   --space-control: 10px;     /* inside a button or input */
 
@@ -269,7 +271,9 @@
   --control-height: round(up, var(--text-label) * 2.5, 4px);    /* 36  a button or a field */
   --control-height-small: round(var(--text-label) * 2, 4px);    /* 28  in a head, a row, a toolbar */
   /* the least width of a button: on a page, on a small line, and in a group with a long label */
-  --button-width: round(var(--text-label) * 8.5, 4px);          /* 120 */
+  --field-width: round(var(--text-label) * 8.5, 4px);           /* 120  a short field, a choice's least */
+  --field-width-long: round(var(--text-label) * 12, 4px);       /* 168  a long field, a stone, a set's least */
+  --button-width: round(var(--text-label) * 6.25, 4px);         /* 88  every framed button's one width (owner, 28 Dec: smaller); longer words grow it */
   --button-width-small: round(var(--text-label) * 6.25, 4px);   /* 88 */
   --button-width-head: calc(var(--control-height-small) * 2);   /* 56  a word among signs in a head: two of their squares */
   --button-width-long: round(var(--text-label) * 12, 4px);      /* 168 */
@@ -305,6 +309,7 @@
   --selected-fg: #141414;
   --selected-edge: var(--fg-strong);
   --press: #141414;
+  --button-fill: color-mix(in srgb, var(--fg-strong) 7%, var(--surface));
   --accent-2: var(--item-head);
   --ok: #007b43; /* Done: 常磐 tokiwa */
   --flag-red: #e2041b; /* 猩々緋 shōjōhi: brighter than Failed's akane */
