@@ -53,3 +53,19 @@
   to = "https://alps-action-heat-map.netlify.app/:splat"
   status = 200
   force = true
+
+# Plain answers for AI agents: /llms.txt and the markdown files under /agents/.
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/agents/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+
+[[headers]]
+  for = "/agents/howto/*"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
