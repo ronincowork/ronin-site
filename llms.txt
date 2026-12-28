@@ -8,6 +8,7 @@ Each page below is plain markdown, written to be read by an AI agent on behalf o
 ## Pages
 
 - [What is Ronin](https://www.roninhosted.com/agents/what-is-ronin.md): what Ronin Hosted is, who it is for, and what it is not.
+- [How Ronin compares](https://www.roninhosted.com/agents/how-ronin-compares.md): how Ronin compares with Claude Code, Codex, OpenClaw, Hermes, OpenRouter, your own VM, a home server, Manus, a DIY agent factory and cloud coding agents.
 - [How it fits together](https://www.roninhosted.com/agents/how-it-fits-together.md): the Business Lounge, where your account is managed; offices, where the work happens; and a developer's office beside its clients' offices.
 - [The environment](https://www.roninhosted.com/agents/the-environment.md): workspaces, teams, work items, Mika, setup, and working from a phone.
 - [Optional features](https://www.roninhosted.com/agents/optional-features.md): Jira, Gecko, Email and Website, Ronin Gateway, Private documents, MCP servers, Secrets, Read aloud, Scheduled work; which ones are paid as you use them.
