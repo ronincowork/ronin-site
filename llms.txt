@@ -1,0 +1,78 @@
+# Ronin Hosted
+
+> Ronin Hosted is your own always-on virtual machine in the cloud, with Ronin built in: the environment where your team of AI agents works, wherever you are.
+> It is for people who work with AI agents such as Claude and Codex and want them working on a machine of their own, and for developers who build applications for their clients on it.
+
+Each page below is plain markdown, written to be read by an AI agent on behalf of its person. The same pages for people: https://www.roninhosted.com/agents/
+
+## Pages
+
+- [What is Ronin](https://www.roninhosted.com/agents/what-is-ronin.md): what Ronin Hosted is, who it is for, and what it is not.
+- [How it fits together](https://www.roninhosted.com/agents/how-it-fits-together.md): the Business Lounge, where your account is managed; offices, where the work happens; and a developer's office beside its clients' offices.
+- [The environment](https://www.roninhosted.com/agents/the-environment.md): workspaces, teams, work items, Mika, setup, and working from a phone.
+- [Optional features](https://www.roninhosted.com/agents/optional-features.md): Jira, Gecko, Email and Website, Ronin Gateway, Private documents, MCP servers, Secrets, Read aloud, Scheduled work; which ones are paid as you use them.
+- [Applications](https://www.roninhosted.com/agents/applications.md): building an application for a client on Ronin, and the demos to look at.
+- [Pricing](https://www.roninhosted.com/agents/pricing.md): the office sizes, what each includes, and what every office includes.
+- [Getting started](https://www.roninhosted.com/agents/getting-started.md): how a person rents an office and signs in.
+- [FAQ](https://www.roninhosted.com/agents/faq.md): short answers to questions an agent will be asked.
+
+## How-to
+
+Short answers from Ronin's own how-to guide, as a person sees things in their office.
+
+### Workspaces
+
+- [What is a Workspace?](https://www.roninhosted.com/agents/howto/what-is-a-workspace.md)
+- [Who can see my code?](https://www.roninhosted.com/agents/howto/who-can-see-my-code.md)
+
+### Teams and Agents
+
+- [What is an Agent?](https://www.roninhosted.com/agents/howto/what-is-an-agent.md)
+- [What is a Team?](https://www.roninhosted.com/agents/howto/what-is-a-team.md)
+- [Does an Agent need a Team?](https://www.roninhosted.com/agents/howto/does-an-agent-need-a-team.md)
+- [Why is my Agent asleep?](https://www.roninhosted.com/agents/howto/why-is-my-agent-asleep.md)
+- [What is the difference between Chat and Terminal?](https://www.roninhosted.com/agents/howto/chat-vs-terminal.md)
+
+### Work items and epics
+
+- [What is a work item?](https://www.roninhosted.com/agents/howto/what-is-a-work-item.md)
+- [What is an Epic?](https://www.roninhosted.com/agents/howto/what-is-an-epic.md)
+
+### Mika
+
+- [Who is Mika?](https://www.roninhosted.com/agents/howto/who-is-mika.md)
+
+### Models and harnesses
+
+- [What is a harness?](https://www.roninhosted.com/agents/howto/what-is-a-harness.md)
+- [How do I sign in to Claude Code or Codex?](https://www.roninhosted.com/agents/howto/sign-in-to-a-harness.md)
+- [Which AI models am I using?](https://www.roninhosted.com/agents/howto/which-models.md)
+- [What is a model service?](https://www.roninhosted.com/agents/howto/what-is-a-model-service.md)
+- [What is the Ronin Gateway?](https://www.roninhosted.com/agents/howto/ronin-gateway.md)
+- [What is OpenRouter?](https://www.roninhosted.com/agents/howto/openrouter.md)
+- [What is Open Model Coder?](https://www.roninhosted.com/agents/howto/open-model-coder.md)
+
+### Features
+
+- [What is an integration?](https://www.roninhosted.com/agents/howto/what-is-an-integration.md)
+- [How do I connect GitHub?](https://www.roninhosted.com/agents/howto/connect-github.md)
+- [How do I connect Jira?](https://www.roninhosted.com/agents/howto/connect-jira.md)
+- [What is office mail, and how do I turn it on?](https://www.roninhosted.com/agents/howto/letterbox.md)
+- [Can I keep confidential records?](https://www.roninhosted.com/agents/howto/private-documents.md)
+- [Where do the names go?](https://www.roninhosted.com/agents/howto/private-documents-names.md)
+- [How do I delete a confidential record?](https://www.roninhosted.com/agents/howto/private-documents-delete.md)
+- [What are Cron Jobs?](https://www.roninhosted.com/agents/howto/cron-jobs.md)
+
+### The machine
+
+- [What is my office's virtual machine?](https://www.roninhosted.com/agents/howto/virtual-machine.md)
+- [How much disk and memory do I have?](https://www.roninhosted.com/agents/howto/disk-and-memory.md)
+- [How do I get files in and out?](https://www.roninhosted.com/agents/howto/files-in-and-out.md)
+- [How do I open a terminal?](https://www.roninhosted.com/agents/howto/open-a-terminal.md)
+- [What is the Business Lounge?](https://www.roninhosted.com/agents/howto/business-lounge.md)
+- [What is an office lease?](https://www.roninhosted.com/agents/howto/office-lease.md)
+
+## Contact
+
+- Support: support@roninhosted.com
+- Website: https://www.roninhosted.com
