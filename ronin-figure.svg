@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="The woman on the ridge">
+  <!-- The woman on the ridge, as Ronin's Home draws her (ronin-cowork public/js/home-terraces.js, HER), still: her paths unchanged, colours from campaign-home.css. -->
+  <polygon points="0,150 480,40 480,300 0,300" fill="#e0491b"/>
+  <line x1="0" y1="150" x2="480" y2="40" stroke="#fff" stroke-width="3"/>
+  <polygon points="0,262 480,250 480,300 0,300" fill="#121212"/>
+  <g transform="translate(330 257) scale(-0.9,0.9)" fill="#121212"><g fill="#121212"><path d="M-3-202C-20-213-40-203-60-196C-84-188-104-194-122-210C-112-186-92-173-68-174C-46-175-26-182-6-189Z"/><path d="M-8-195C-34-190-50-170-84-163C-62-156-36-163-17-178Z"/></g><path d="M-7-195C-6-204 8-206 14-199C16-196 16-192 16-190L18-186.500L16.500-184.500L17-181.500L15.500-180L15.500-177.500C13-174.500 9-174.500 6.500-176L6-167C10-164 14-161 16-156C19-148 20-142 17-134L16-118C18-92 18-50 25-3L27 0H-34C-24-8-18-28-16-58C-14-84-15-104-14-118L-25-113L-29-136L-13-139C-13-152-10-162-3-167L-4-177C-9-183-9-189-7-195Z"/><path d="M-5-160C1-163 8-160 9-154L14-122C16-112 12-100 12-100L4-98C2-84-6-66-13-54L-31-62C-24-84-14-112-10-132Z"/><path fill="none" stroke="#e0491b" stroke-width="1.8" d="M-13-139L17-136M-14-119L16-119M9-154L14-122C16-112 12-100 12-100M4-98C2-84-6-66-13-54L-31-62M-2-167L9-153"/><path d="M7-110L13-106L23-92L19-89L9-101Z"/><path fill="#fff" d="M20.500-91.500L70-14L72-7L67-12L18-89.500Z"/></g>
+</svg>
