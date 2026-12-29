@@ -6,6 +6,7 @@
   <title>Paintless dent repair | Ronin Hosted</title>
   <link rel="icon" href="/nin-mark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" /><link rel="icon" href="/nin-mark-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" /><link rel="apple-touch-icon" href="/apple-touch-icon-180.png" sizes="180x180" /><link rel="stylesheet" href="/ronin-tokens.css" /><link rel="stylesheet" href="/site.css" /><link rel="stylesheet" href="/explainers/pbs.css" /><link rel="stylesheet" href="/demo/demo.css" />
   <link rel="alternate" type="text/markdown" href="/llms.txt" />
+  <style>.app-answer .app-built{margin:var(--space-section) 0 0;padding:0;list-style:none}.app-answer .app-built li{padding:var(--space-inset) 0;border-top:var(--edge) solid var(--line-2)}.app-answer .app-built li:last-child{border-bottom:var(--edge) solid var(--line-2)}.app-answer p{max-width:72ch}</style>
 </head><body>
   <header class="site-header"><div class="site-header__inner"><a class="brand" href="/"><img src="/nin-mark.svg" alt="Ronin" /><span class="brand-name">RONIN</span></a><nav class="site-nav" aria-label="Primary"><a href="/#why">Why Ronin</a><a href="/#work">How you work</a><a href="/#your-work">Your Work</a><a href="/#pricing">Pricing</a><a href="/explainers/">Explainers</a><a href="/#hosted">Get Ronin Hosted</a></nav></div></header>
   <main class="page demo">
@@ -45,6 +46,33 @@
       <figure class="visual-frame"><picture><source media="(max-width: 560px)" srcset="/demo/dent-repair/estimate-phone.png" width="780" height="1688" /><img src="/demo/dent-repair/estimate.png" width="1920" height="1200" alt="A car's photos and papers beside its priced estimate" /></picture><figcaption>The whole file, priced on the insurer's chart.</figcaption></figure>
       <figure class="visual-frame"><img src="/demo/dent-repair/rules.png" width="1920" height="1200" alt="The dent count beside the insurer's price chart for a hood" /><figcaption>What the insurer asks for, with the source.</figcaption></figure>
       <figure class="visual-frame"><img src="/demo/dent-repair/ccc-entry.png" width="1920" height="1200" alt="The estimate line by line, ticked off as it is typed in" /><figcaption>Ready for CCC submission.</figcaption></figure>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>What does it do</h2>
+      <p>For a paintless dent repair shop. Ten-Mil, the shop’s assistant, puts the car, the insurer, the photos, the dent count and the parts to come off into one file, prices every dent on that insurer’s own chart, and lays the estimate out the way CCC asks for it, ready for the shop to enter and send. It asks before it goes: a panel with no photo, an extra nobody put down. After the estimate is sent, it answers a short pay with the reason for everything still owed, and each weekday morning lists the cars waiting and on whom, with the message to send.</p>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>How is it built</h2>
+      <ul class="app-built">
+        <li><strong>The assistant,</strong> Ten-Mil (named per office), is the shop’s one agent to talk to.</li>
+        <li><strong>Three extensions, each its own team:</strong> Estimate and Approval (an estimator who gets each car’s estimate right on the insurer’s rules, and a claims writer who answers the insurer, writes supplements with reasons and prepares the CCC entry); Repair (a bay planner for parts, techs and the bay); Payment (a bookkeeper for deposits, insurers’ and lenders’ checks, the deductible, what’s late and what each car earned).</li>
+        <li><strong>Behaviours and loadout classes:</strong> one loadout class per agent, each with its behaviour, and one behaviour per extension telling the assistant what to hand to that team.</li>
+        <li><strong>Three bots, each reading a photo or scan:</strong> the shop’s handwritten hail dent count, panel by panel, never guessing a number; an insurer’s estimate, matched line by line to the shop’s own lines; an insurer’s PDR price chart, every cell copied exactly.</li>
+        <li><strong>A program</strong> prices a dent count on the insurer’s rules.</li>
+        <li><strong>Schedule:</strong> the morning list, weekdays at the shop’s own morning hour and time zone.</li>
+        <li><strong>Outside:</strong> models through the Ronin Gateway, and the public VIN lookup. CCC ONE is not connected: the estimate is made ready to type into it, on the CCC Entry page.</li>
+        <li><strong>Screens:</strong> Jobs; each car (Estimate with the insurer’s rules, In the Bay, Getting Paid, History); CCC Entry; Shop Profile. Photos come from the phone’s camera.</li>
+        <li><strong>Records:</strong> one record per car, whole; photos; the shop’s profile; insurers’ charts the shop has read in. A shared rulebook, each insurer’s PDR prices and rules with their sources, is one copy used by every office running the app.</li>
+      </ul>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>Can I build something like this</h2>
+      <p><strong>Ronin provides:</strong> agents, teams and extensions; the storefront and design library; the bot runner; schedules; records and the shared store across offices; the phone camera; models through the Ronin Gateway; putting the application on a client’s office from the Business Lounge.</p>
+      <p><strong>Built for this app:</strong> the pricing program, the rooms, the behaviours and loadout classes, the three bots, the rulebook and the demo data.</p>
+      <p><strong>Today:</strong> demo data only; not yet running at a real shop.</p>
     </section>
 
   </main><footer class="site-footer"><span>Ronin Hosted · Jonction Services sp. z o.o.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a> · <a href="/agents/">For AI agents</a></span></footer>
