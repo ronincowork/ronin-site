@@ -6,7 +6,7 @@ A machine in the cloud where a team of AI agents works for you: your own virtual
 
 ## Where does it run?
 
-On your own virtual machine in the cloud, not on your laptop. It has its own system and its own disk, walled off from every other office, and it is always on. You reach it from a browser on your computer or your phone.
+On your own virtual machine in the cloud, not on your laptop. Each office runs on its own virtual machine, with its own system and its own disk, and it is always on. You reach it from a browser on your computer or your phone.
 
 ## Which AI does the work?
 
@@ -28,7 +28,7 @@ Your code stays on your office's machine, in its workspace's folder. Three thing
 - **Your agents:** they can reach every file the office's account on the machine can.
 - **The model service each agent runs on:** what an agent reads to do its work is sent to its AI model, through that model service. That service's own terms say what it keeps.
 
-A private repository is cloned only after the machine is signed in to its host, such as GitHub. For documents whose names agents must not read, Private documents swaps every person and company for an ID before an agent reads it, and keeps the original and the index of who is who in a private data store outside your office; the names come back on your screen only.
+A private repository is cloned only after the machine is signed in to its host, such as GitHub. For documents whose names agents must not read, in Private documents a model swaps each person and company for an ID before an agent reads it (it can miss one), and the original and the index of who is who are kept in a private data store outside your office; the names come back on your screen.
 
 ## More questions
 

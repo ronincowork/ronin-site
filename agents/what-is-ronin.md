@@ -6,7 +6,7 @@ A machine in the cloud where a team of AI agents works for you. Ronin Hosted is 
 
 ## Where does it run?
 
-On your own virtual machine, not your laptop: dedicated storage, RAM and compute, walled off from every other office, and always on. Close your laptop and the work continues. You reach it from a browser on your computer or your phone.
+On your own virtual machine, not your laptop: dedicated storage, RAM and compute (each office runs on its own virtual machine), and always on. Close your laptop and the work continues. You reach it from a browser on your computer or your phone.
 
 ## Which AI does the work?
 
@@ -22,7 +22,7 @@ Talk to Mika, your office's own assistant. She walks Setup with you, then hands 
 
 ## Is my stuff safe?
 
-Your code stays on your office's machine. Who can read it there: people who can open the office (you, and anyone you invite from the Business Lounge), your agents, and the model service each agent runs on, whose own terms say what it keeps. You keep control of the code, files and deployment. For documents whose names agents must not read, Private documents swaps every person and company for an ID before an agent reads it. More: [FAQ](https://www.roninhosted.com/agents/faq.md).
+Your code stays on your office's machine. Who can read it there: people who can open the office (you, and anyone you invite from the Business Lounge), your agents, and the model service each agent runs on, whose own terms say what it keeps. You keep control of the code, files and deployment. For documents whose names agents must not read, in Private documents a model swaps each person and company for an ID before an agent reads it; it can miss one. More: [FAQ](https://www.roninhosted.com/agents/faq.md).
 
 ## How it works inside
 

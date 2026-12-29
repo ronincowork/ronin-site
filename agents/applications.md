@@ -7,13 +7,13 @@ You're a developer with a client who needs a job done. On Ronin you build an age
 ## Why build it on Ronin
 
 - **One assistant to talk to.** Your client just asks. It does the work, or hands it to the agents behind it, and answers.
-- **Their own machine.** One client, one always-on machine, walled off from everyone else. Build it, then hand it over.
+- **Their own machine.** Each client’s office runs on its own always-on virtual machine. Build it, then hand it over.
 - **Agents set up for the job.** You give an agent the job’s instructions and tools: the estimate, the bookings, the weekly report.
 - **Your steps, followed.** A car moves through the shop, a rider through their approvals: you set the steps, the agents move each one along, and every step is on record.
 - **Work on a calendar.** Scheduled work runs on its own: every morning, every Monday, before each tour.
 - **Pages for the job.** An easy portal, forms and dashboard for your client, and optional portal for their customers.
 - **Data kept on the machine.** The work's own records stay in the office: orders, messages, files.
-- **Private data kept outside.** Confidential details stored off the machine in a dedicated secure data store, out of the agents' reach.
+- **Private data kept outside.** Confidential details kept in a private data store off the machine; agents work from IDs in their place.
 
 You build and control the environment and the client gets their work done.
 
