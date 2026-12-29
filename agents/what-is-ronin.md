@@ -26,13 +26,13 @@ Your code stays on your office's machine. Who can read it there: people who can 
 
 ## The Ronin stack
 
-Ronin is an operating platform for agents. It facilitates collaboration between agents and provides the foundation for building and running agent-powered applications. Ronin is layers 3 and 4 below.
+Ronin is an operating platform for agents. It facilitates collaboration between agents and provides the foundation for building and running agent-powered applications. Ronin is layer 4, and it facilitates layer 3.
 
-5. **Application: agent-powered applications.** Agents, software and human interfaces combined to serve a specific business purpose.
-4. **Environment: agent operating platform.** Persistent infrastructure, shared resources, tools, data, access controls, deployment and operational services.
-3. **Collaboration: multi-agent orchestration.** Teams, delegation, communication, coordination and collective execution.
-2. **Execution: individual agents.** Agents with defined roles, instructions, tools and objectives.
-1. **Foundation: agent harnesses.** Claude Code, Codex and other agent execution systems.
+5. **Application: agent-powered applications.** Business-specific applications combining agents, software and human interfaces.
+4. **Environment: agent operating platform (Ronin).** Persistent infrastructure, shared services, deployment and application runtime.
+3. **Collaboration: multi-agent orchestration (facilitated by Ronin).** Communication, delegation, coordination and collective execution.
+2. **Execution: agent harnesses.** Claude Code, Codex and other systems that enable models to perform work.
+1. **Foundation: language models.** The underlying intelligence and reasoning capabilities.
 
 ## How it works inside
 
