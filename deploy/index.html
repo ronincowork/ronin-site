@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ronin Hosted: hand your client a running application, not a repo</title>
+  <meta name="description" content="Build an application in your own Ronin office, then hand each client an office of their own: its own machine and sign-in, updated from yours." />
+  <link rel="icon" href="/nin-mark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" /><link rel="icon" href="/nin-mark-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" /><link rel="apple-touch-icon" href="/apple-touch-icon-180.png" sizes="180x180" />
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/ronin-tokens.css" />
+  <link rel="stylesheet" href="/site-scale.css" />
+  <link rel="stylesheet" href="/explainers/pbs.css" />
+  <link rel="stylesheet" href="/demo/demo.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ronin Hosted" />
+  <meta property="og:url" content="https://www.roninhosted.com/deploy/" />
+  <meta property="og:title" content="Ronin Hosted: hand your client a running application, not a repo" />
+  <meta property="og:description" content="Build an application in your own Ronin office, then hand each client an office of their own: its own machine and sign-in, updated from yours." />
+  <meta property="og:image" content="https://www.roninhosted.com/deploy/share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root{color-scheme:dark}:root[data-theme='light']{color-scheme:light}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-snap-type:y proximity;scroll-padding-top:var(--header-height)} body{margin:0;background:var(--site-paper);color:var(--fg-strong);font-family:var(--font-ui);line-height:var(--site-leading-body)}
+    a{color:inherit}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:var(--site-paper);border-bottom:var(--edge) solid var(--line)}.nav{height:var(--header-height);display:flex;align-items:center;justify-content:space-between;gap:var(--space-section)}.brand{display:flex;align-items:center;gap:var(--space-inset);text-decoration:none;font-weight:var(--weight-bold);letter-spacing:.16em}.brand img{width:30px;height:30px}.links{display:flex;align-items:center;gap:var(--space-section);font-size:var(--site-small)}.links a{text-decoration:none}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 var(--space-section);border:var(--edge) solid var(--line-3);border-radius:var(--radius-large);background:transparent;color:var(--fg-strong);font:var(--weight-strong) var(--site-body)/1 var(--font-ui);text-decoration:none;white-space:nowrap;transition:background var(--motion-quick),border-color var(--motion-quick)}.button:hover{border-color:var(--fg-strong)}.button--red{background:var(--press-agent);border-color:var(--press-agent);color:var(--on-strong)}.button--red:hover{background:var(--press-agent-hover);border-color:var(--press-agent-hover)}.links .button{min-height:40px;padding:0 var(--space-subsection);font-size:var(--site-small)}
+    .hero{min-height:calc(100svh - var(--header-height));padding:var(--site-space-page) 0;overflow:hidden;display:flex;align-items:center}.hero-grid{max-width:900px}.eyebrow,.section-label{font-size:var(--site-label);letter-spacing:.18em;text-transform:uppercase;font-weight:var(--weight-strong);color:var(--kaki-lift)}h1{margin:var(--space-inset) 0 var(--space-section);font:var(--weight-regular) var(--site-display)/var(--site-leading-display) var(--font-ui);letter-spacing:-.02em;max-width:800px}h2,h3{font-weight:var(--weight-regular)}.lede{font-size:var(--site-lede);line-height:var(--leading-body);max-width:760px;color:var(--fg)}.actions{display:flex;gap:var(--space-inset);flex-wrap:wrap;margin-top:var(--space-section)}.micro{margin-top:var(--space-subsection);font-size:var(--site-small);color:var(--muted)}
+    section{padding:var(--site-space-page) 0}.hero,#why,#work,#your-work,#pricing,.closing-page{scroll-snap-align:start}#why,#work,#your-work,#pricing{min-height:calc(100svh - var(--header-height));display:flex;align-items:center}.intro{display:grid;grid-template-columns:.65fr 1.35fr;gap:var(--site-space-block);margin-bottom:var(--site-space-block)}.intro h2{margin:0;font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);letter-spacing:-.02em}.intro p{margin:0;font-size:var(--site-lede);color:var(--muted);max-width:620px}.usp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-subsection)}.usp{position:relative;min-height:260px;padding:var(--space-section);border:var(--edge) solid var(--line);overflow:hidden}.usp em{position:absolute;right:20px;top:-12px;font:var(--weight-regular) var(--site-display) var(--font-ui);font-style:normal;color:var(--line)}.usp h3{margin:var(--space-section) 0 var(--space-inset);font:var(--weight-regular) var(--site-heading)/var(--leading-tight) var(--font-ui)}.usp p{max-width:480px;color:var(--muted);font-size:var(--site-body)}.usp strong{color:var(--fg-strong)}
+    .dark{background:var(--site-band-bg);color:var(--site-band-fg);border-top:var(--edge) solid var(--site-band-line);border-bottom:var(--edge) solid var(--site-band-line)}.dark .section-label{color:var(--kaki)}.dark .intro p{color:var(--site-band-fg);opacity:.8}.modes{display:grid;grid-template-columns:1fr 1fr;gap:var(--edge);background:var(--line-3);border:var(--edge) solid var(--line-3)}.mode{background:var(--site-band-bg);padding:var(--site-space-block)}.mode small{color:var(--kaki);font-weight:var(--weight-strong);letter-spacing:.13em}.mode h3{font:var(--weight-regular) var(--site-title)/var(--leading-tight) var(--font-ui);margin:var(--space-subsection) 0}.mode p,.mode ul{opacity:.8}.mode ul{padding-left:var(--space-subsection)}
+    .credits{padding:var(--site-space-block) 0;background:var(--agent-head);color:var(--on-strong)}.credits-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--site-space-block);align-items:center}.credits h2{font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);margin:0}.credits h3{font:var(--weight-regular) var(--site-heading)/var(--leading-tight) var(--font-ui);margin:0 0 var(--space-inset)}.credits p{font-size:var(--site-body);margin:0}.credits .credit-note{margin-top:var(--space-inset);font-size:var(--site-small);opacity:.85}
+    .use-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-subsection)}.use{padding:var(--space-section);border-top:3px solid var(--kaki)}.use h3{font:var(--weight-regular) var(--site-heading)/var(--leading-tight) var(--font-ui)}.use p{color:var(--muted)}.integrations{margin-top:var(--space-subsection);padding:var(--space-section);background:var(--site-band-bg);color:var(--site-band-fg);border:var(--edge) solid var(--site-band-line);display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--space-section);align-items:center}.integrations h3{font:var(--weight-regular) var(--site-heading)/var(--leading-tight) var(--font-ui);margin:0 0 var(--space-paragraph)}.integrations p{margin:0;opacity:.8}.integration-list{display:flex;flex-wrap:wrap;gap:var(--space-paragraph);justify-content:flex-end}.integration-list span,.integration-list a{border:var(--edge) solid var(--line-3);padding:var(--space-control) var(--space-inset);font-size:var(--site-label);letter-spacing:.08em}.integration-list a{border-color:currentColor;color:inherit;text-decoration:none}.integration-list a:hover{background:var(--site-band-fg);color:var(--site-band-bg)}
+    .pricing{padding:var(--site-space-block) 0;background:var(--inset)}.pricing-head{display:flex;justify-content:space-between;align-items:end;gap:var(--site-space-block);margin-bottom:var(--space-subsection)}.pricing-head h2{font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);letter-spacing:-.02em;margin:var(--space-paragraph) 0 0}.pricing-head p{max-width:530px;margin:0;color:var(--muted)}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-inset);margin-bottom:var(--space-subsection)}.price-card{padding:var(--space-subsection);border:var(--edge) solid var(--line)}.price-card h3{font:var(--weight-regular) var(--site-lede)/var(--leading-tight) var(--font-ui);margin:0}.price{font:var(--weight-regular) var(--site-title)/var(--leading-tight) var(--font-ui);margin:var(--space-row) 0 var(--space-paragraph)}.price small{font:var(--weight-strong) var(--site-small) var(--font-ui)}.stone-list{list-style:none;padding:0;margin:0;border-top:var(--edge) solid var(--line)}.stone-list li{padding:var(--space-paragraph) 0;border-bottom:var(--edge) solid var(--line);font-size:var(--site-small);color:var(--muted)}.stone-list strong{color:var(--fg-strong)}.included-bar{margin:0 0 var(--space-paragraph);padding:var(--space-paragraph) var(--space-subsection);background:var(--site-band-bg);color:var(--site-band-fg);border:var(--edge) solid var(--site-band-line);font-size:var(--site-label);font-weight:var(--weight-strong);letter-spacing:.14em;text-transform:uppercase}.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-paragraph)}.value-card{padding:var(--space-inset) var(--space-subsection);border-top:3px solid var(--kaki)}.value-card h3{font:var(--weight-regular) var(--site-lede)/var(--leading-tight) var(--font-ui);margin:0 0 var(--space-row)}.value-card p{margin:0;color:var(--muted);font-size:var(--site-small)}.pricing-note{margin:var(--space-inset) 0 0;color:var(--muted);font-size:var(--site-label)}
+    .control{display:grid;grid-template-columns:1fr 1fr;gap:var(--site-space-block);align-items:start}.control h2{font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);margin:var(--space-paragraph) 0 var(--space-subsection)}.facts{border-top:var(--edge) solid var(--line)}.fact{display:grid;grid-template-columns:160px 1fr;gap:var(--space-subsection);padding:var(--space-subsection) 0;border-bottom:var(--edge) solid var(--line)}.fact b{font-size:var(--site-small)}.fact span{font-size:var(--site-small);color:var(--muted)}
+    .closing-page{min-height:calc(100svh - var(--header-height));display:flex;flex-direction:column}.final{padding:var(--site-space-block) 0;background:var(--inset);flex:1;display:flex;align-items:center}.closing-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--site-space-block)}.closing-option{display:flex;flex-direction:column}.closing-option h2{font:var(--weight-regular) var(--site-title)/var(--site-leading-display) var(--font-ui);margin:var(--space-paragraph) 0 var(--space-inset)}.closing-option p{font-size:var(--site-body);color:var(--muted);margin:0;max-width:510px}.closing-option .actions{margin-top:auto;padding-top:var(--space-section)}footer{scroll-snap-align:end;background:var(--site-band-bg);color:var(--site-band-fg);border-top:var(--edge) solid var(--site-band-line);padding:var(--space-section) 0}.footer{display:flex;justify-content:space-between;gap:var(--space-subsection);font-size:var(--site-label);opacity:.85}.footer a{color:var(--site-band-fg)}
+    @media(max-width:850px){html{scroll-snap-type:none}#why,#work,#your-work,#pricing,.closing-page,.hero{min-height:0}.hero{padding:var(--site-space-block) 0}.links>a:not(.button){display:none}.credits-grid,.closing-grid,.control,.integrations{grid-template-columns:1fr}.credits-grid,.closing-grid{gap:var(--space-section)}.pricing-head{display:block}.pricing-head p{margin-top:var(--space-subsection)}.integration-list{justify-content:flex-start}.use-grid,.value-grid{grid-template-columns:1fr 1fr}.intro{grid-template-columns:1fr}.usp-grid{grid-template-columns:1fr}}
+    .get-doors{margin-top:var(--space-section)}
+    .phone-only{display:none}@media(max-width:560px){.phone-only{display:inline}.included-bar,.value-grid,.mode ul,.mode p,.usp p,.use p,.integrations p,.credits p,.own-servers{display:none}html{scroll-padding-top:66px}.wrap{width:min(100% - 26px,1180px)}.price-grid,.use-grid,.value-grid,.modes{grid-template-columns:1fr}.fact{grid-template-columns:1fr;gap:var(--space-row)}section,.pricing,.credits,.final{padding:var(--site-space-page) 0}.nav{height:66px}.actions .button{width:100%}.brand span{font-size:var(--site-label)}.hero{padding:var(--site-space-block) 0}h1{margin-bottom:var(--space-subsection)}.hero{padding-bottom:var(--site-space-page)}.intro{gap:var(--space-inset);margin-bottom:var(--space-section)}.intro p{font-size:var(--site-body)}.usp-grid{gap:var(--space-subsection)}.usp{min-height:0;padding:var(--space-subsection)}.usp em{top:var(--space-inset);right:var(--space-subsection);font-size:var(--site-heading)}.usp h3{margin:var(--space-inset) 0 0;font-size:var(--site-lede)}.usp p{margin:0}.mode{padding:var(--space-section) var(--space-subsection)}.mode h3{margin:var(--space-inset) 0}.use-grid{gap:0}.use{padding:var(--space-subsection) 0 var(--space-section)}.use h3{margin:0 0 var(--space-paragraph)}.use p{margin:0}.integrations{padding:var(--space-subsection)}.value-card{padding:var(--space-inset) 0}.closing-grid{gap:var(--site-space-block)}.closing-option .actions{padding-top:var(--space-subsection)}.footer{flex-direction:column;gap:var(--space-paragraph)}}
+    main .hero{flex-direction:column;align-items:stretch;padding-bottom:var(--site-space-block)}main .hero-grid{max-width:none;margin-top:auto;margin-bottom:auto}main .hero-grid>div{max-width:900px}
+    .scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-subsection);margin-top:var(--site-space-block)}.scenes a{display:flex;flex-direction:column;gap:var(--space-paragraph);padding-top:var(--space-inset);border-top:var(--edge) solid var(--line);text-decoration:none;color:var(--fg)}.scenes strong{font-weight:var(--weight-strong);color:var(--fg-strong)}.scenes span{font-size:var(--site-small);color:var(--muted)}.scenes a:hover strong{text-decoration:underline}
+    .scene{min-height:calc(100svh - var(--header-height));display:flex;align-items:center;scroll-snap-align:start;border-top:var(--edge) solid var(--line)}.scene-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--site-space-block);align-items:center}.flip .scene-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.flip .scene-text{order:2}.scene h2{margin:0;font:var(--weight-strong) var(--site-title)/var(--leading-tight) var(--font-ui);color:var(--fg-strong)}.scene-text p{margin:var(--space-subsection) 0 0;font:var(--weight-regular) var(--site-lede)/var(--site-leading-body) var(--font-ui);color:var(--fg)}.scene-text a{display:inline-block;margin-top:calc(var(--space-subsection) * 2);font-size:var(--site-body)}video.shot{cursor:pointer;display:block}.shot-wrap{position:relative}.shot-wrap--wide{width:100%}.shot-wrap--portrait{justify-self:center;max-width:100%}.sound{position:absolute;right:var(--space-inset);bottom:var(--space-inset);display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:var(--edge) solid var(--line);background:var(--site-paper);color:var(--fg-strong);cursor:pointer}.sound svg{width:18px;height:18px}.sound .waves{display:none}.sound[aria-pressed="true"] .waves{display:inline}.sound[aria-pressed="true"] .mute{display:none}.shot.shot--wide{width:100%;height:auto;aspect-ratio:16/10;background:none;object-fit:cover}.shot.shot--portrait{aspect-ratio:390/600;width:auto;height:min(600px,calc(100svh - var(--header-height) - 2 * var(--site-space-block)));max-width:100%;justify-self:center;background:none;border:var(--edge) solid var(--line);object-fit:cover}.shot{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;border:var(--edge) solid var(--line);background:var(--inset);color:var(--muted);font-size:var(--site-small)}
+    .to-top{position:fixed;right:var(--space-section);bottom:var(--space-section);z-index:5;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:var(--edge) solid var(--line);background:var(--site-paper);color:var(--fg-strong);text-decoration:none;opacity:0;pointer-events:none;transition:opacity 200ms}.to-top.is-on{opacity:1;pointer-events:auto}
+    @media(max-width:850px){.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{min-height:0}.scene-grid{grid-template-columns:1fr}.flip .scene-grid{grid-template-columns:1fr}.flip .scene-text{order:0}}
+    .door-page{width:min(1180px,calc(100% - 40px));margin:auto;padding:0}.door-loop{display:flex;justify-content:center;padding:0 0 var(--site-space-page)}.door-content{padding:0}.door-content .door-page{padding-top:0}.door-loop .shot-wrap--wide{width:min(860px,100%)}.scenes div{display:flex;flex-direction:column;gap:var(--space-paragraph);padding-top:var(--space-inset);border-top:var(--edge) solid var(--line);color:var(--fg)}.scenes.three{grid-template-columns:repeat(3,minmax(0,1fr))}.door-close{padding:var(--site-space-page) 0;border-top:var(--edge) solid var(--line)}.door-close h2{margin:0;font:var(--weight-strong) var(--site-title)/var(--leading-tight) var(--font-ui);color:var(--fg-strong)}.door-close p{margin:var(--space-subsection) 0 0;font-size:var(--site-lede);color:var(--fg)}.door-close .actions{margin-top:calc(var(--space-subsection) * 2)}@media(max-width:850px){.scenes.three{grid-template-columns:1fr}.door-loop{padding-bottom:var(--site-space-block)}}
+    .fold{border-top:var(--edge) solid var(--line-2)}
+    .fold:last-child{border-bottom:var(--edge) solid var(--line-2)}
+    .fold>summary,.fold-line{display:grid;grid-template-columns:1fr auto;gap:var(--space-subsection);align-items:start;padding:var(--space-section) 0;list-style:none;cursor:pointer}
+    .fold-line{cursor:default}
+    .fold>summary::-webkit-details-marker{display:none}
+    .fold>summary::after{content:"›";color:var(--muted);font-size:var(--site-heading);line-height:1;transition:transform var(--motion-quick)}
+    .fold[open]>summary::after{transform:rotate(90deg)}
+    .fold h2{margin:0 0 var(--space-row)}
+    .fold summary p,.fold-line p{margin:0;max-width:40em;color:var(--muted)}
+    .fold-body{padding-bottom:var(--space-section)}
+    .fold-body figure+p{margin-top:var(--space-section)}
+    .ronin-phone img{width:min(100%,390px)}
+
+    .apps .pbs-hero{margin-bottom:var(--site-space-page)}
+    #run .doors{margin-top:var(--space-section)}
+    .apps .why-points{grid-template-columns:repeat(4,minmax(0,1fr))}
+    @media(max-width:1100px){.apps .why-points{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:850px){.apps .why-points{grid-template-columns:1fr}}
+    .apps .pbs-hero .lede{margin:var(--space-subsection) 0 var(--space-section)}
+    .apps .pbs-section{padding:var(--site-space-page) 0}
+    .apps .pbs-points li p{margin:0;color:var(--muted)}
+    .apps .pbs-section > p strong{color:var(--fg-strong)}
+    .apps ol.pbs-points{counter-reset:step}
+    .apps ol.pbs-points strong::before{counter-increment:step;content:counter(step) ". "}
+    .apps .pbs-section .button--primary{color:var(--on-strong);text-decoration:none}
+    .apps .shots .visual-frame{margin:var(--space-section) 0 0}
+    .compare{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-inset);margin:var(--space-section) 0 0}
+    .compare div{padding:var(--space-subsection);border:var(--edge) solid var(--line-2);border-radius:var(--radius-large)}
+    .compare span{display:block;color:var(--muted);font-size:var(--site-small);margin-bottom:var(--space-paragraph)}
+    .compare .is-us{border-color:var(--kaki-lift)}
+    .compare .is-us strong{color:var(--fg-strong)}
+    @media(max-width:850px){.apps .pbs-points{grid-template-columns:1fr}.compare{grid-template-columns:1fr 1fr}}
+    </style>
+  <link rel="alternate" type="text/markdown" href="/llms.txt" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><img src="/nin-mark.svg" alt="" /><span>RONIN</span></a>
+      <nav class="links" aria-label="Primary">
+        <a href="/#why">Why Ronin</a><a href="/#work">How you work</a><a href="/#your-work">Your Work</a><a href="/#pricing">Pricing</a><a href="/explainers/">Explainers</a>
+        <a class="button button--red" href="https://hq.roninhosted.com/">Get Ronin Hosted</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Hand your client a running application, not a repo.</h1>
+          <p class="lede"><strong>Build it in your Ronin office, then hand each client an office of their own.</strong><br />On Ronin you build an agent that does the job, on a machine of their own, and hand the whole machine over.</p>
+          <div class="actions"><a class="button button--red" href="https://hq.roninhosted.com/">Get Ronin Hosted</a></div>
+        </div>
+      </div>
+      <div class="wrap scenes three"><div><strong>Their own office</strong><span>One client, one always-on machine, with its own sign-in.</span></div><div><strong>Packaged once</strong><span>The assistant, its pages and its tools, built once as an application.</span></div><div><strong>Updated from yours</strong><span>Publish a new version, then put it on each client office from the Business Lounge.</span></div></div>
+    </section>
+
+    <section class="door-loop">
+      <div class="shot-wrap shot-wrap--portrait"><video class="shot shot--portrait" autoplay muted loop playsinline preload="metadata" data-voiced="/new/deploy-vo.mp4" poster="/new/deploy-poster.png" width="390" height="600" aria-label="The tour operator’s new tour form"><source src="/new/deploy.mp4" type="video/mp4" /></video></div>
+    </section>
+
+    <section class="door-content">
+      <div class="page demo door-page">
+    <section class="pbs-section">
+      <h2>Why build it on Ronin</h2>
+      <ul class="pbs-points why-points">
+        <li><strong>One assistant to talk to.</strong><p>Your client just asks. It does the work, or hands it to the agents behind it, and answers.</p></li>
+        <li><strong>Their own machine.</strong><p>One client, one always-on machine, walled off from everyone else. Build it, then hand it over.</p></li>
+        <li><strong>Agents trained for the job.</strong><p>You train an agent to do the job your client needs: the estimate, the bookings, the weekly report.</p></li>
+        <li><strong>Your steps, followed.</strong><p>A car moves through the shop, a rider through their approvals: you set the steps, the agents move each one along, and every step is on record.</p></li>
+        <li><strong>Work on a calendar.</strong><p>Scheduled work runs on its own: every morning, every Monday, before each tour.</p></li>
+        <li><strong>Pages for the job.</strong><p>An easy portal, forms and dashboard for your client, and optional portal for their customers.</p></li>
+        <li><strong>Data kept on the machine.</strong><p>The work's own records stay in the office: orders, messages, files.</p></li>
+        <li><strong>Private data kept outside.</strong><p>Confidential details stored off the machine in a dedicated secure data store, out of the agents' reach.</p></li>
+      </ul>
+      <p class="demo-line">You build and control the environment and the client gets their work done.</p>
+    </section>
+
+    <section class="pbs-section" id="run">
+      <h2>Applications built on Ronin</h2>
+      <p class="demo-line">Built by developers on Ronin for operators. Each runs as a demo.</p>
+  <ul class="doors">
+      <li><a href="/demo/agency-gantry/"><img src="/demo/doors/agency-gantry-market.png" width="96" height="96" alt="" /><span><strong>Agency Gantry</strong>Watches your client's rivals.</span></a></li>
+      <li><a href="/demo/tour-operator/"><img src="/demo/doors/tour-operator-tuscany.png" width="96" height="96" alt="" /><span><strong>Tour operator</strong>Keeps every booking moving.</span></a></li>
+      <li><a href="/demo/dent-repair/"><img src="/demo/doors/dent-repair.png" width="96" height="96" alt="" /><span><strong>Paintless dent repair</strong>Builds the estimate, tracks the claim.</span></a></li>
+      <li><a href="/demo/patagonia/"><img src="/demo/doors/patagonia-heat-map.png" width="96" height="96" alt="" /><span><strong>Patagonia Tip Top</strong>A mountain guide's office: the Alps Action Heat Map, and her tours.</span></a></li>
+    </ul>
+    </section>
+
+    <section class="pbs-section">
+      <h2>Not an AI employee</h2>
+      <div class="compare">
+        <div><span>Chatbot</span>You ask it</div>
+        <div><span>SaaS</span>You adapt to it</div>
+        <div><span>AI employee</span>You manage it</div>
+        <div class="is-us"><span>Intelligent application</span><strong>You order from it</strong></div>
+      </div>
+    </section>
+
+      </div>
+    </section>
+
+    <section class="door-close">
+      <div class="wrap">
+        <h2>From $11 a month an office.</h2>
+        <p>See the office sizes on <a href="/#pricing">Pricing</a>, and the whole story on <a href="/">roninhosted.com</a>.</p>
+        <div class="actions"><a class="button button--red" href="https://hq.roninhosted.com/">Get Ronin Hosted</a></div>
+      </div>
+    </section>
+
+  </main>
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+  <footer><div class="wrap footer"><span>Ronin</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a> · <a href="/agents/">For AI agents</a> · <a class="phone-only" href="https://hq.roninhosted.com/">Own servers</a><span class="phone-only"> · </span><a href="https://hq.roninhosted.com/">Sign in</a></span></div></footer>
+  <script>
+    // An ad's ?src= rides on to the Lounge, so its visits can be counted.
+    (() => { const src = new URLSearchParams(location.search).get('src'); if (!src) return;
+      for (const a of document.querySelectorAll('a[href^="https://hq.roninhosted.com"]')) { const u = new URL(a.href); u.searchParams.set('src', src); a.href = u.href; } })();
+    // The back-to-top arrow shows once the first screen has gone by.
+    (() => { const up = document.querySelector('.to-top'), hero = document.querySelector('.hero');
+      new IntersectionObserver(([e]) => up.classList.toggle('is-on', !e.isIntersecting)).observe(hero); })();
+    // Asked for less motion: the loops stay on their poster still.
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) for (const v of document.querySelectorAll('video[autoplay]')) { v.removeAttribute('autoplay'); v.pause(); v.load(); }
+    // A click (or Space or Enter) on a loop pauses it; again plays it.
+    for (const v of document.querySelectorAll('video.shot')) {
+      const say = () => v.setAttribute('aria-label', v.paused ? 'Play' : 'Pause');
+      const flip = () => { if (v.paused) v.play(); else v.pause(); };
+      v.tabIndex = 0; v.setAttribute('role', 'button'); say();
+      v.addEventListener('play', say); v.addEventListener('pause', say);
+      v.addEventListener('click', flip);
+      v.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); } });
+    }
+    // A loop with a voiced file gets a speaker button: on, it restarts with its voice, plays once and goes back to silent; the other voices go quiet.
+    const voiced = [...document.querySelectorAll('video.shot[data-voiced]')];
+    const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="waves" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="mute" d="M16 9l5 6M21 9l-5 6"/></svg>';
+    const sound = (v, on) => {
+      const b = v.parentElement.querySelector('.sound');
+      b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', on ? 'Sound off' : 'Sound on');
+      v.src = on ? v.dataset.voiced : v.dataset.silent; v.muted = !on; v.loop = !on; v.currentTime = 0; v.play();
+    };
+    for (const v of voiced) {
+      v.dataset.silent = v.querySelector('source').src;
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'sound'; b.innerHTML = icon; b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Sound on');
+      b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true';
+        if (on) for (const o of voiced) if (o !== v && !o.muted) sound(o, false);
+        sound(v, on); });
+      v.addEventListener('ended', () => { if (!v.muted) sound(v, false); }); // the voice plays once, then the silent loop carries on
+      v.after(b);
+    }
+  </script>
+</body>
+</html>
