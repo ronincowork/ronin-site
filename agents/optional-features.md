@@ -8,7 +8,7 @@ Features marked * are paid as you use them, through the Ronin Gateway. The other
 - **Gecko:** run your office from the AI you already use. Make Claude, ChatGPT or Codex your office's gecko, and it runs your Ronin office for you: it gives the work to your agents, keeps after it, and tells you when it's done. It has a seat in your office, and what it does is on the board under its name. More: https://www.roninhosted.com/gecko/
 - **Private documents\*:** your agents work from IDs, not names. A model swaps each person and company for an ID before an agent reads it, and can miss one; the original goes to a private data store off your office. When an agent answers, the names come back on your screen. Delete a document, and Ronin removes the office’s redacted copy, and the original and its key from the private data store. More: https://www.roninhosted.com/private-documents/
 - **Email and Website\*:** easy to add a domain, have agents use email, and have your own website.
-- **Ronin Gateway\*:** models from many providers on one account: prepaid credits, 5% on top.
+- **Ronin Gateway\*:** models from many providers on one account: prepaid credits, 5% on top. Through the Gateway, external sources are already connected, with no account or key for each and one bill from your office’s credits: Exa (web search), DataForSEO (search volume), Apify (social profiles, a brand’s running ads, place reviews), Browserbase (a browser for pages that block others) and Netlify (a published site with forms).
 - **MCP servers:** connect any MCP server, and your agents use its tools.
 - **Secrets:** paste an API key once into a private field; agents use it, and it never appears in a chat.
 - **Read aloud\*:** press the speaker on an agent and hear its last reply.
