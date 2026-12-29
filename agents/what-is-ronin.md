@@ -24,12 +24,12 @@ Talk to Mika, your office's own assistant. She walks Setup with you, then hands 
 
 Your code stays on your office's machine. Who can read it there: people who can open the office (you, and anyone you invite from the Business Lounge), your agents, and the model service each agent runs on, whose own terms say what it keeps. You keep control of the code, files and deployment. For documents whose names agents must not read, in Private documents a model swaps each person and company for an ID before an agent reads it; it can miss one. More: [FAQ](https://www.roninhosted.com/agents/faq.md).
 
-## The Ronin stack
+## The agent technology stack
 
-Ronin is an operating platform for agents. It facilitates collaboration between agents and provides the foundation for building and running agent-powered applications. Ronin covers layers 3 to 5, with layer 4 as its core.
+Ronin is an operating platform for agents. It facilitates collaboration between agents and provides the foundation for building and running agent-powered applications. The agent technology stack has five layers. Ronin is layer 4; it facilitates layer 3 and enables layer 5.
 
-5. **Application: agent-powered applications.** Business-specific applications combining agents, software and human interfaces.
-4. **Environment: agent operating platform (Ronin’s core).** Persistent infrastructure, shared services, deployment and application runtime.
+5. **Application: agent-powered applications (enabled by Ronin).** Business-specific applications combining agents, software and human interfaces.
+4. **Environment: agent operating platform (Ronin).** Persistent infrastructure, shared services, deployment and application runtime.
 3. **Collaboration: multi-agent orchestration (facilitated by Ronin).** Communication, delegation, coordination and collective execution.
 2. **Execution: agent harnesses.** Claude Code, Codex and other systems that enable models to perform work.
 1. **Foundation: language models.** The underlying intelligence and reasoning capabilities.
