@@ -30,8 +30,19 @@
     main .hero{flex-direction:column;align-items:stretch;padding-bottom:var(--site-space-block)}main .hero-grid{max-width:none;margin-top:auto;margin-bottom:auto}main .hero-grid>div{max-width:900px}
     .scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-subsection);margin-top:var(--site-space-block)}.scenes a{display:flex;flex-direction:column;gap:var(--space-paragraph);padding-top:var(--space-inset);border-top:var(--edge) solid var(--line);text-decoration:none;color:var(--fg)}.scenes strong{font-weight:var(--weight-strong);color:var(--fg-strong)}.scenes span{font-size:var(--site-small);color:var(--muted)}.scenes a:hover strong{text-decoration:underline}
     .scene{min-height:calc(100svh - var(--header-height));display:flex;align-items:center;scroll-snap-align:start;border-top:var(--edge) solid var(--line)}.scene-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--site-space-block);align-items:center}.flip .scene-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.flip .scene-text{order:2}.scene h2{margin:0;font:var(--weight-strong) var(--site-title)/var(--leading-tight) var(--font-ui);color:var(--fg-strong)}.scene-text p{margin:var(--space-subsection) 0 0;font:var(--weight-regular) var(--site-lede)/var(--site-leading-body) var(--font-ui);color:var(--fg)}.scene-text a{display:inline-block;margin-top:calc(var(--space-subsection) * 2);font-size:var(--site-body)}video.shot{cursor:pointer;display:block}.shot-wrap{position:relative}.shot-wrap--wide{width:100%}.shot-wrap--portrait{justify-self:center;max-width:100%}.sound{position:absolute;right:var(--space-inset);bottom:var(--space-inset);display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:var(--edge) solid var(--line);background:var(--site-paper);color:var(--fg-strong);cursor:pointer}.sound svg{width:18px;height:18px}.sound .waves{display:none}.sound[aria-pressed="true"] .waves{display:inline}.sound[aria-pressed="true"] .mute{display:none}.shot.shot--wide{width:100%;height:auto;aspect-ratio:16/10;background:none;object-fit:cover}.shot.shot--portrait{aspect-ratio:390/600;width:auto;height:min(600px,calc(100svh - var(--header-height) - 2 * var(--site-space-block)));max-width:100%;justify-self:center;background:none;border:var(--edge) solid var(--line);object-fit:cover}.shot{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;border:var(--edge) solid var(--line);background:var(--inset);color:var(--muted);font-size:var(--site-small)}
-    .why-ronin{min-height:calc(100svh - var(--header-height));display:flex;align-items:center;scroll-snap-align:start;border-top:var(--edge) solid var(--line)}.why-ronin img{display:block;width:100%;height:auto}.ronin-stack img{display:block;width:100%;height:auto}.stack-section{min-height:calc(100svh - var(--header-height));display:flex;align-items:center;scroll-snap-align:start;border-top:var(--edge) solid var(--line)}@media(max-width:850px){.stack-section{min-height:0}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}@media(max-width:850px){.why-ronin{min-height:0}}
+    .why-ronin{min-height:calc(100svh - var(--header-height));display:flex;align-items:center;scroll-snap-align:start;border-top:var(--edge) solid var(--line)}.stack-section{min-height:calc(100svh - var(--header-height));display:flex;align-items:center;scroll-snap-align:start;border-top:var(--edge) solid var(--line)}@media(max-width:850px){.stack-section{min-height:0}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}@media(max-width:850px){.why-ronin{min-height:0}}
     .scenes.five{grid-template-columns:repeat(5,minmax(0,1fr))}.scene .kicker{margin:0 0 var(--space-subsection);font-size:var(--site-small);letter-spacing:.12em;text-transform:uppercase;color:var(--kaki)}.scene-text .provides{margin:calc(var(--space-subsection) * 2) 0 0;font-weight:var(--weight-strong);font-size:var(--site-body);color:var(--fg-strong)}.provides-list{margin:var(--space-inset) 0 0;padding:0;list-style:none}.provides-list li{padding:var(--space-inset) 0;border-top:var(--edge) solid var(--line);font-size:var(--site-body);line-height:var(--site-leading-body);color:var(--fg)}.provides-list li:last-child{border-bottom:var(--edge) solid var(--line)}.shot-todo{display:flex;align-items:center;justify-content:center;border:var(--edge) dashed var(--line);color:var(--muted);font-size:var(--site-small)}.what-build{padding:var(--site-space-page) 0;border-top:var(--edge) solid var(--line)}.what-build h2{margin:0;font:var(--weight-strong) var(--site-title)/var(--leading-tight) var(--font-ui);color:var(--fg-strong)}.what-build p{max-width:720px;margin:var(--space-subsection) 0 0;font-size:var(--site-lede);color:var(--fg)}.what-build a{display:inline-block;margin-top:calc(var(--space-subsection) * 2);font-size:var(--site-body)}@media(max-width:850px){.scenes.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .still{display:block;width:100%;height:auto;border:var(--edge) solid var(--line)}
+    .gk{margin:0 0 var(--space-subsection);font-size:var(--site-small);letter-spacing:.12em;text-transform:uppercase;color:var(--kaki)}.gh{margin:0;font:var(--weight-strong) var(--site-title)/var(--leading-tight) var(--font-ui);color:var(--fg-strong)}
+    .glabel{margin:0;font-size:var(--site-small);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+    .gbox{display:flex;flex-direction:column;border:2px solid var(--fg-strong);background:var(--site-paper)}.gbody{padding:var(--space-subsection)}.gbox h3,.st-layer h3{margin:var(--space-paragraph) 0 0;font:var(--weight-strong) var(--site-heading)/var(--leading-tight) var(--font-ui);color:var(--fg-strong)}.gbox p:not(.glabel):not(.gbase),.st-layer p:not(.glabel){margin:var(--space-paragraph) 0 0;font-size:var(--site-body);color:var(--fg)}
+    .gbase{margin:auto 0 0;padding:var(--space-paragraph) var(--space-subsection);background:var(--site-band-bg);color:var(--site-band-fg);font-size:var(--site-small);font-weight:var(--weight-strong);letter-spacing:.12em;text-transform:uppercase}
+    .wr-flow{display:grid;grid-template-columns:minmax(0,5fr) minmax(110px,1.4fr) minmax(0,6fr);align-items:center;margin-top:var(--site-space-block)}.wr-arrow{display:flex;flex-direction:column;align-items:center;gap:var(--space-paragraph);text-align:center;color:var(--fg-strong)}.wr-arrow .glabel{color:var(--fg-strong)}.wr-fan{width:100%;height:240px}.wr-down{display:none;width:24px;height:48px}.wr-clients{display:grid;gap:var(--space-inset)}
+    .gfoot{margin:var(--site-space-block) 0 0;font-size:var(--site-lede);font-weight:var(--weight-strong);color:var(--kaki)}
+    .st-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:var(--site-space-block);align-items:center}.st-lede{margin:var(--space-subsection) 0 0;font-size:var(--site-lede);line-height:var(--site-leading-body);color:var(--muted)}
+    .st-layers{display:grid;grid-template-columns:40px minmax(0,1fr);gap:var(--space-inset) var(--space-inset)}.st-ronin{grid-row:1 / 4;display:flex;align-items:center;justify-content:center;border:2px solid var(--fg-strong);border-right:0;margin-right:var(--space-inset)}.st-ronin span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:var(--site-small);font-weight:var(--weight-strong);letter-spacing:.2em;text-transform:uppercase;color:var(--kaki)}
+    .st-layer{grid-column:2;padding:var(--space-subsection);border:2px solid var(--fg-strong)}.st-layers>.st-layer:nth-child(n+5){grid-column:2}.st-layer em{float:right;font-style:normal;letter-spacing:0;text-transform:none}.st-core{background:var(--site-band-bg);border-color:var(--site-band-bg)}.st-shade{background:var(--site-band-bg);border-color:var(--site-band-bg);box-shadow:inset 0 0 0 999px rgb(255 255 255 / .2)}.st-core h3,.st-core p,.st-shade h3,.st-shade p,.st-core .glabel,.st-shade .glabel{color:var(--site-band-fg)!important}.st-mark{font-weight:var(--weight-strong);letter-spacing:.12em!important;text-transform:uppercase!important}
+    @media(max-width:850px){.wr-flow{grid-template-columns:1fr;gap:var(--space-inset)}.wr-fan{display:none}.wr-down{display:block}.st-grid{grid-template-columns:1fr}.st-layer em{float:none;display:block;margin-top:2px}}
     .to-top{position:fixed;right:var(--space-section);bottom:var(--space-section);z-index:5;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:var(--edge) solid var(--line);background:var(--site-paper);color:var(--fg-strong);text-decoration:none;opacity:0;pointer-events:none;transition:opacity 200ms}.to-top.is-on{opacity:1;pointer-events:auto}
     @media(max-width:850px){.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{min-height:0}.scene-grid{grid-template-columns:1fr}.flip .scene-grid{grid-template-columns:1fr}.flip .scene-text{order:0}}
   </style>
@@ -61,11 +72,21 @@
 
     <section class="why-ronin" id="why-ronin">
       <div class="wrap">
-        <h2 class="sr-only">Build in your Ronin office. Deploy into your clients’ own Ronin offices.</h2>
-        <picture>
-          <source media="(max-width: 850px)" srcset="/new/why-ronin-portrait.png" width="1080" height="1350" />
-          <img src="/new/why-ronin.png" width="1600" height="900" alt="Your development office, where agents build applications, deploys and updates one application into three client offices, where agents execute business processes; each office runs on its own copy of Ronin. One application. Independent client environments. The same operating platform." loading="lazy" />
-        </picture>
+        <p class="gk">Why Ronin</p>
+        <h2 class="gh">Build in your Ronin office.<br />Deploy into your clients’ own Ronin offices.</h2>
+        <div class="wr-flow">
+          <div class="gbox wr-dev"><div class="gbody"><p class="glabel">Your development office</p><h3>Agents building applications</h3><p>Write, test, review and package.</p></div><p class="gbase">Ronin</p></div>
+          <div class="wr-arrow" aria-hidden="true"><p class="glabel">Application deployment and updates</p>
+            <svg class="wr-fan" viewBox="0 0 120 240" preserveAspectRatio="none"><path d="M0 120H50C80 120 80 30 112 30M50 120H112M50 120C80 120 80 210 112 210" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M104 24l10 6-10 6zM104 114l10 6-10 6zM104 204l10 6-10 6z" fill="currentColor"/></svg>
+            <svg class="wr-down" viewBox="0 0 24 48"><path d="M12 0V40M5 33l7 9 7-9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div class="wr-clients">
+            <div class="gbox"><div class="gbody"><p class="glabel">Client 1</p><h3>Operational office</h3><p>Agents executing business processes.</p></div><p class="gbase">Ronin</p></div>
+            <div class="gbox"><div class="gbody"><p class="glabel">Client 2</p><h3>Operational office</h3><p>Agents executing business processes.</p></div><p class="gbase">Ronin</p></div>
+            <div class="gbox"><div class="gbody"><p class="glabel">Client 3</p><h3>Operational office</h3><p>Agents executing business processes.</p></div><p class="gbase">Ronin</p></div>
+          </div>
+        </div>
+        <p class="gfoot">One application. Independent client environments. The same operating platform.</p>
       </div>
     </section>
 
@@ -79,7 +100,7 @@
     <section class="scene flip" id="build-deploy">
       <div class="wrap scene-grid">
         <div class="scene-text"><p class="kicker">Built on Ronin · Paintless dent repair</p><h2>Fixing the dents is the easy part; getting paid by the insurer isn’t.</h2><p class="provides">What Ronin provides</p><ul class="provides-list"><li>An office of your own, where your agents build the application.</li><li>The application packaged once, as a version from its own repository.</li><li>A private office for each shop, on its own virtual machine.</li><li>New versions put on each shop’s office from the Business Lounge.</li></ul><a href="/demo/dent-repair/">Explore Paintless dent repair →</a></div>
-        <div class="shot shot--wide shot-todo" role="img" aria-label="Paintless dent repair"><span>[Loop to come: Paintless dent repair]</span></div>
+        <img class="still" src="/new/dent-still.png" width="960" height="600" alt="Ten-Mil’s estimate for a car, every dent priced on the insurer’s chart, ready for CCC ONE" loading="lazy" />
       </div>
     </section>
 
@@ -93,7 +114,7 @@
     <section class="scene flip" id="operate">
       <div class="wrap scene-grid">
         <div class="scene-text"><p class="kicker">Built on Ronin · Agency Gantry</p><h2>Your client’s rival went on sale, and you heard it from your client.</h2><p class="provides">What Ronin provides</p><ul class="provides-list"><li>Agents that stay running between jobs.</li><li>Scheduled work: the rivals read every week, the report every Monday.</li><li>The Ronin Gateway’s research connections and browser, paid from the office’s credits.</li><li>Rooms for the client: the report, the rivals, the year at a glance.</li></ul><a href="/demo/agency-gantry/">Explore Agency Gantry →</a></div>
-        <div class="shot shot--wide shot-todo" role="img" aria-label="Agency Gantry"><span>[Loop to come: Agency Gantry]</span></div>
+        <img class="still" src="/new/gantry-still.png" width="1520" height="950" alt="A year of rival ski brands’ homepages, month by month, coloured by sale, products and brand" loading="lazy" />
       </div>
     </section>
 
@@ -105,12 +126,16 @@
     </section>
 
     <section class="stack-section">
-      <div class="wrap">
-        <h2 class="sr-only">Ronin is an operating platform for agents. It facilitates collaboration between agents and provides the foundation for building and running agent-powered applications.</h2>
-        <picture class="ronin-stack">
-          <source media="(max-width: 850px)" srcset="/new/ronin-stack-portrait.png" width="1080" height="1350" />
-          <img src="/new/ronin-stack.png" width="1600" height="900" alt="The agent technology stack, five layers. 5, application, enabled by Ronin: agent-powered applications; business-specific applications combining agents, software and human interfaces. 4, environment, Ronin: agent operating platform; persistent infrastructure, shared services, deployment and application runtime. 3, collaboration, facilitated by Ronin: multi-agent orchestration; communication, delegation, coordination and collective execution. 2, execution: agent harnesses; Claude Code, Codex and other systems that enable models to perform work. 1, foundation: language models; the underlying intelligence and reasoning capabilities." loading="lazy" />
-        </picture>
+      <div class="wrap st-grid">
+        <div class="st-intro"><p class="gk">The agent technology stack</p><h2 class="gh">Ronin is an operating platform for agents.</h2><p class="st-lede">It facilitates collaboration between agents and provides the foundation for building and running agent-powered applications.</p></div>
+        <div class="st-layers">
+          <div class="st-ronin"><span>Ronin</span></div>
+          <div class="st-layer st-shade"><p class="glabel">5 · Application <em>Enabled by Ronin</em></p><h3>Agent-powered applications</h3><p>Business-specific applications combining agents, software and human interfaces.</p></div>
+          <div class="st-layer st-core"><p class="glabel">4 · Environment <em class="st-mark">Ronin</em></p><h3>Agent operating platform</h3><p>Persistent infrastructure, shared services, deployment and application runtime.</p></div>
+          <div class="st-layer st-shade"><p class="glabel">3 · Collaboration <em>Facilitated by Ronin</em></p><h3>Multi-agent orchestration</h3><p>Communication, delegation, coordination and collective execution.</p></div>
+          <div class="st-layer"><p class="glabel">2 · Execution</p><h3>Agent harnesses</h3><p>Claude Code, Codex and other systems that enable models to perform work.</p></div>
+          <div class="st-layer"><p class="glabel">1 · Foundation</p><h3>Language models</h3><p>The underlying intelligence and reasoning capabilities.</p></div>
+        </div>
       </div>
     </section>
 
