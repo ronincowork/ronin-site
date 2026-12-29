@@ -24,11 +24,11 @@ What Ronin is: your own always-on cloud machine where teams of AI agents work, o
 3. **Teams, not one agent:** a lead splits the work, others build and check, tracked as work items.
 4. **Ready, not a project:** nothing to install or maintain; run it from your phone.
 5. **Build once, hand it off:** build in your office, roll it out to each client as their own office, running in production and updated from yours, without building your own deployment.
-6. **One office per client or project:** each office is its own machine. One office's agents can't see another office's work.
+6. **One office per client or project:** each office runs on its own virtual machine, with its own files and its own agents.
 
 ## Workspaces or separate offices?
 
-Inside one office, Workspaces keep projects tidy, but the office's agents can reach every file on that machine. Separate offices are separate machines, so one office's agents can't see another office's work at all. That's the reason to take one office per client.
+Inside one office, Workspaces keep projects tidy, but the office's agents can reach every file on that machine. Each office runs on its own virtual machine, with its own files and its own agents. That's the reason to take one office per client.
 
 ## When something else fits better
 

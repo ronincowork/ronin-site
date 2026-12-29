@@ -6,6 +6,7 @@
   <title>Patagonia Tip Top | Ronin Hosted</title>
   <link rel="icon" href="/nin-mark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" /><link rel="icon" href="/nin-mark-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" /><link rel="apple-touch-icon" href="/apple-touch-icon-180.png" sizes="180x180" /><link rel="stylesheet" href="/ronin-tokens.css" /><link rel="stylesheet" href="/site.css" /><link rel="stylesheet" href="/explainers/pbs.css" /><link rel="stylesheet" href="/demo/demo.css" />
   <link rel="alternate" type="text/markdown" href="/llms.txt" />
+  <style>.app-answer .app-built{margin:var(--space-section) 0 0;padding:0;list-style:none}.app-answer .app-built li{padding:var(--space-inset) 0;border-top:var(--edge) solid var(--line-2)}.app-answer .app-built li:last-child{border-bottom:var(--edge) solid var(--line-2)}.app-answer p{max-width:72ch}</style>
 </head><body>
   <header class="site-header"><div class="site-header__inner"><a class="brand" href="/"><img src="/nin-mark.svg" alt="Ronin" /><span class="brand-name">RONIN</span></a><nav class="site-nav" aria-label="Primary"><a href="/#why">Why Ronin</a><a href="/#work">How you work</a><a href="/#your-work">Your Work</a><a href="/#pricing">Pricing</a><a href="/explainers/">Explainers</a><a href="/#hosted">Get Ronin Hosted</a></nav></div></header>
   <main class="page demo">
@@ -18,6 +19,33 @@
       <li><a href="/demo/patagonia/heat-map/"><img src="/demo/doors/patagonia-heat-map.png" width="96" height="96" alt="" /><span><strong>Alps Action Heat Map</strong>A live heat map of what's happening across the dates of your trip.</span></a></li>
       <li><div class="door"><img src="/demo/doors/patagonia-tours.png" width="96" height="96" alt="" /><span><strong>Tour builder</strong>Every tour she has run, ready to shape the next one.</span></div></li>
     </ul>
+
+    <section class="pbs-section app-answer">
+      <h2>What does it do</h2>
+      <p>A mountain guiding company in the Alps, and two jobs its agents keep going. The <strong>Alps Action Heat Map</strong>: twice a week the agents read public Alpine sources and put every dated happening (races, festivals, openings) on a heat map of the Alps over the dates of a trip, each with its own page and the sentence it came from. The <strong>tour builder</strong>: every tour she has run, ready to shape the next one. The operator also has the Tour Operator’s bookings, guests and drafts.</p>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>How is it built</h2>
+      <ul class="app-built">
+        <li><strong>One application, two extensions:</strong> the office runs the Tour Operator application (above), with its Tour Builder extension holding her 82 past tours, and the Heat Map extension added on.</li>
+        <li><strong>The assistant</strong> is the office’s one agent to talk to; she asks the heat map through its call tool.</li>
+        <li><strong>The heat map’s team:</strong> an Editor (starts each round, writes the findings, posts, the weekly letter and hut notes, checks and publishes) and a Scout (reads the sources, fills thin regions, mends and adds sources). Only the Editor is asked; it wakes the Scout.</li>
+        <li><strong>Behaviours and loadout classes:</strong> one for the assistant’s part, one each for the Editor and the Scout, with the heat map’s working tool.</li>
+        <li><strong>A bot</strong> pulls each dated happening out of a page’s text with its exact sentence.</li>
+        <li><strong>Schedule:</strong> Monday and Thursday at 04:00 UTC, the Editor starts the round.</li>
+        <li><strong>Outside:</strong> public web pages read by the office’s browser, with the Ronin Gateway’s browser when a site refuses; web search; models through the Gateway; the public site published to Netlify. Sending the letter and hut notes is built but switched off.</li>
+        <li><strong>Screens:</strong> the Heat Map room for the operator (Findings, Posts, Letters, Hut Notes, Sources, Brief); the public Alps Action Heat Map at /demo/patagonia/heat-map/, with a page per happening and the posts.</li>
+        <li><strong>Records:</strong> the brief, sources, rounds, each page’s text as read by date, findings, posts, letters, hut notes and the site’s data.</li>
+      </ul>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>Can I build something like this</h2>
+      <p><strong>Ronin provides:</strong> teams and agents made from the package; the assistant picking up the extension; turn-taking; schedules; the browser and web search through the Ronin Gateway; the Netlify tool; the storefront and room framework; applying it to an office from the Business Lounge.</p>
+      <p><strong>Built for this app:</strong> the Heat Map package (its two tools and their programs, the bot, the behaviours and classes, the room, the set-up playbook) and the public site’s pages and map.</p>
+      <p><strong>Demo data is real:</strong> a winter round of 40 public Alpine sources, 215 happenings and 22 posts.</p>
+    </section>
 
   </main><footer class="site-footer"><span>Ronin Hosted · Jonction Services sp. z o.o.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a> · <a href="/agents/">For AI agents</a></span></footer>
 </body></html>

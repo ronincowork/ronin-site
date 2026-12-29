@@ -6,6 +6,7 @@
   <title>Agency Gantry | Ronin Hosted</title>
   <link rel="icon" href="/nin-mark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" /><link rel="icon" href="/nin-mark-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" /><link rel="apple-touch-icon" href="/apple-touch-icon-180.png" sizes="180x180" /><link rel="stylesheet" href="/ronin-tokens.css" /><link rel="stylesheet" href="/site.css" /><link rel="stylesheet" href="/explainers/pbs.css" /><link rel="stylesheet" href="/demo/demo.css" />
   <link rel="alternate" type="text/markdown" href="/llms.txt" />
+  <style>.app-answer .app-built{margin:var(--space-section) 0 0;padding:0;list-style:none}.app-answer .app-built li{padding:var(--space-inset) 0;border-top:var(--edge) solid var(--line-2)}.app-answer .app-built li:last-child{border-bottom:var(--edge) solid var(--line-2)}.app-answer p{max-width:72ch}</style>
 </head><body>
   <header class="site-header"><div class="site-header__inner"><a class="brand" href="/"><img src="/nin-mark.svg" alt="Ronin" /><span class="brand-name">RONIN</span></a><nav class="site-nav" aria-label="Primary"><a href="/#why">Why Ronin</a><a href="/#work">How you work</a><a href="/#your-work">Your Work</a><a href="/#pricing">Pricing</a><a href="/explainers/">Explainers</a><a href="/#hosted">Get Ronin Hosted</a></nav></div></header>
   <main class="page demo">
@@ -42,6 +43,32 @@
       <figure class="visual-frame"><picture><source media="(max-width: 560px)" srcset="/demo/agency-gantry/skis-market-phone.png" width="780" height="1688" /><img src="/demo/agency-gantry/skis-market.png" width="1920" height="1200" alt="A year of ski brands' homepages, coloured by sale, products and brand" /></picture><figcaption>A year of rivals' homepages, at a glance.</figcaption></figure>
       <figure class="visual-frame"><img src="/demo/agency-gantry/skis-report.png" width="1920" height="1200" alt="A weekly report with its headline and findings" /><figcaption>The Monday report.</figcaption></figure>
       <figure class="visual-frame"><img src="/demo/agency-gantry/skis-rivals.jpg" width="1920" height="1200" alt="Rival brands, each with a tick and a reason" /><figcaption>The rivals to follow, ready for your yes.</figcaption></figure>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>What does it do</h2>
+      <p>For an agency with brand clients. Name the client, and the agents propose up to 24 rival brands to follow, each with a reason; you untick the ones that don’t belong. Every week they open each rival’s homepage, set it against the past year, and have a one-page report ready on Monday: what changed, how it compares, what matters to the client. Ask Vigie, the assistant, "What has ZAG done since summer?" and get an answer with dates from the record. The report downloads as a Word file.</p>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>How is it built</h2>
+      <ul class="app-built">
+        <li><strong>The assistant,</strong> Vigie (named per office), is the only agent people talk to: projects, each project’s brand list, adding a brand.</li>
+        <li><strong>Brand Watch, its own team:</strong> a lead, and one agent per client project, brought up when the project starts. They propose the rivals, read the homepages, write each brand’s story and the weekly report. Only one project’s agents are awake at a time.</li>
+        <li><strong>Behaviours and loadout classes:</strong> one loadout class per agent. The assistant reaches Brand Watch through a call tool; Brand Watch’s agents have their own working tool.</li>
+        <li><strong>Two bots:</strong> one finds a brand’s homepage; one reads it (headline, offer, and whether it’s a sale, a product or the brand).</li>
+        <li><strong>Reading:</strong> a program with a headless browser installed on the office reads today’s homepage, and the past year from a public web archive wherever a copy was saved. A site that couldn’t be read is named in the report.</li>
+        <li><strong>Schedule:</strong> each project’s weekly reading, Mondays at 04:00, shown on the app’s Schedule page, which is Ronin’s own scheduling panel.</li>
+        <li><strong>Screens:</strong> Projects; for each project, Time Series, Weekly Reports, Brands and Schedule; each brand’s page with twelve months of homepages, its story, what has changed and what to watch.</li>
+        <li><strong>Records:</strong> per project, the client, the brand list, notes, each brand’s homepage readings and screenshots, the stories and the weekly reports.</li>
+      </ul>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>Can I build something like this</h2>
+      <p><strong>Ronin provides:</strong> agents, teams, loadout classes and behaviours; scheduled work; turn-taking so one project’s agents run at a time; bots; the browser; models through the Ronin Gateway; the storefront and design library; the catalogue and set-up steps in the Business Lounge.</p>
+      <p><strong>Built for this app:</strong> the projects and brand list, the programs that read homepages and the archive, the brand page, the time series, the weekly report and its Word export, and all the screens.</p>
+      <p><strong>Demo data:</strong> one project, Black Crows, with 20 ski brands, a year of homepages and one report.</p>
     </section>
 
   </main><footer class="site-footer"><span>Ronin Hosted · Jonction Services sp. z o.o.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a> · <a href="/agents/">For AI agents</a></span></footer>

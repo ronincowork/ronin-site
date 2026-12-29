@@ -6,6 +6,7 @@
   <title>Tour operator | Ronin Hosted</title>
   <link rel="icon" href="/nin-mark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" /><link rel="icon" href="/nin-mark-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" /><link rel="apple-touch-icon" href="/apple-touch-icon-180.png" sizes="180x180" /><link rel="stylesheet" href="/ronin-tokens.css" /><link rel="stylesheet" href="/site.css" /><link rel="stylesheet" href="/explainers/pbs.css" /><link rel="stylesheet" href="/demo/demo.css" />
   <link rel="alternate" type="text/markdown" href="/llms.txt" />
+  <style>.app-answer .app-built{margin:var(--space-section) 0 0;padding:0;list-style:none}.app-answer .app-built li{padding:var(--space-inset) 0;border-top:var(--edge) solid var(--line-2)}.app-answer .app-built li:last-child{border-bottom:var(--edge) solid var(--line-2)}.app-answer p{max-width:72ch}</style>
 </head><body>
   <header class="site-header"><div class="site-header__inner"><a class="brand" href="/"><img src="/nin-mark.svg" alt="Ronin" /><span class="brand-name">RONIN</span></a><nav class="site-nav" aria-label="Primary"><a href="/#why">Why Ronin</a><a href="/#work">How you work</a><a href="/#your-work">Your Work</a><a href="/#pricing">Pricing</a><a href="/explainers/">Explainers</a><a href="/#hosted">Get Ronin Hosted</a></nav></div></header>
   <main class="page demo">
@@ -42,6 +43,32 @@
       <figure class="visual-frame"><img src="/demo/tour-operator/demo-ready.jpg" width="1920" height="1200" alt="A tour's page beside the form it is made from, ready to publish" /><figcaption>The tour's page, ready for your yes.</figcaption></figure>
       <figure class="visual-frame"><img src="/demo/tour-operator/demo-drafts.png" width="1920" height="1200" alt="Two drafted quotes, one in French and one in English" /><figcaption>What a draft looks like.</figcaption></figure>
       <figure class="visual-frame"><picture><source media="(max-width: 560px)" srcset="/demo/tour-operator/demo-tours-phone.png" width="780" height="1688" /><img src="/demo/tour-operator/demo-tours.png" width="1920" height="1200" alt="The list of tours and their bookings" /></picture><figcaption><span class="on-wide">Every booking, what's paid and what's missing.</span><span class="on-phone">Every tour, and the places left.</span></figcaption></figure>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>What does it do</h2>
+      <p>For a small cycling tour company: a handful of group tours a year, riders writing in two languages, and one person in the office. Musette, the office’s assistant, keeps every booking moving. She drafts the quote in the rider’s language, checks every booking each morning for what’s unpaid or missing, drafts the email that’s due, and turns a few lines into a new tour with its page in French and English. The operator reads, changes and sends. Guests have their own page to ask for a tour, see their bookings and write in.</p>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>How is it built</h2>
+      <ul class="app-built">
+        <li><strong>The assistant,</strong> Musette (her name is set per office), is the one agent the operator talks to: bookings, guests, drafts and tours.</li>
+        <li><strong>Behind her:</strong> a round agent that does the morning check and the group emails she asks for, and, from the Tour Builder extension, a tour designer that plans, writes and changes tours when she hands over the job.</li>
+        <li><strong>Behaviours and loadout classes:</strong> each agent is born from a loadout class naming its behaviours and tools: the assistant’s covers the office, project management and the Letterbox, with tools for tours, bookings, messages and work items.</li>
+        <li><strong>A bot,</strong> the post man, writes one whole email to one guest from their bookings and messages, when the assistant asks.</li>
+        <li><strong>Schedule:</strong> one round every day at 06:00 UTC: deposits, balances and the usual emails that fall due.</li>
+        <li><strong>Outside:</strong> guests’ email comes in and goes out through the office’s Letterbox and mail. Guests’ names, contact details, medical and food needs and emergency contacts are kept in Confidential Records, outside the office, and never shown to an agent; agents work with a first name and a number. The public website is published to Netlify with the business’s own account. Guests pay by bank transfer and the operator marks it: no payment provider.</li>
+        <li><strong>Screens:</strong> the operator’s rooms Tours, Tour Maker, Guests, Drafts and Costs; the guest’s own room; a public website with a page per tour, in French and English.</li>
+        <li><strong>Records:</strong> tours, house rules, usual emails, messages, tour pages and photos; each booking is an order moving New, Quoted, Deposit paid, Paid in full, with its log.</li>
+      </ul>
+    </section>
+
+    <section class="pbs-section app-answer">
+      <h2>Can I build something like this</h2>
+      <p><strong>Ronin provides:</strong> the agents and teams, built from the package’s loadout classes; schedules; the order and record stores; the Letterbox and office mail; Confidential Records; models through the Ronin Gateway; the Netlify tool; the storefront frame and design library; the guest’s sign-in and door; putting the application on a client’s office from the Business Lounge.</p>
+      <p><strong>Built for this app:</strong> the rooms and the guest’s page, the programs for bookings, sums, costs, drafts and publishing, the behaviours, the post man bot, the set-up playbook, and two sets of demo data.</p>
+      <p><strong>Not live yet:</strong> publishing through Ronin’s own Netlify account (today the business’s own Netlify token is used).</p>
     </section>
 
   </main><footer class="site-footer"><span>Ronin Hosted · Jonction Services sp. z o.o.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a> · <a href="/agents/">For AI agents</a></span></footer>
