@@ -8,7 +8,7 @@ You're a developer with a client who needs a job done. On Ronin you build an age
 
 - **One assistant to talk to.** Your client just asks. It does the work, or hands it to the agents behind it, and answers.
 - **Their own machine.** One client, one always-on machine, walled off from everyone else. Build it, then hand it over.
-- **Agents trained for the job.** You train an agent to do the job your client needs: the estimate, the bookings, the weekly report.
+- **Agents set up for the job.** You give an agent the job’s instructions and tools: the estimate, the bookings, the weekly report.
 - **Your steps, followed.** A car moves through the shop, a rider through their approvals: you set the steps, the agents move each one along, and every step is on record.
 - **Work on a calendar.** Scheduled work runs on its own: every morning, every Monday, before each tour.
 - **Pages for the job.** An easy portal, forms and dashboard for your client, and optional portal for their customers.
