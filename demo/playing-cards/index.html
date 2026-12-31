@@ -27,6 +27,10 @@
   .played .turn { transform:rotateY(180deg); }
   .face { position:absolute; inset:0; border-radius:1em; border:1.5px solid var(--ink); box-shadow:0 4px 0 var(--ink); backface-visibility:hidden; -webkit-backface-visibility:hidden; overflow:hidden; }
   .front { background:#fff; transform:rotateY(180deg); padding:1.3em 1.5em; }
+  /* A turn shows one face at a time (no 3D back-hiding, which Safari doesn't honour here): the card squeezes to its edge, the face changes, it opens again. */
+  .turn, .played .turn { transform:none; transition:none; }
+  .front { transform:none; visibility:hidden; }
+  .played .front { visibility:visible; } .played .back { visibility:hidden; }
 
   /* the back: full bleed, a fine printed lattice inside a hairline frame */
   .back { background:var(--c); color:#fff; border-color:var(--c); }
@@ -93,7 +97,15 @@
     document.getElementById('board').innerHTML = pool.slice(0, 5).join('');
     document.getElementById('hand').innerHTML = pool.slice(5, 7).join('');
   }
-  document.addEventListener('click', function (e) { var c = e.target.closest('.card'); if (c) c.classList.toggle('played'); });
+  function turn(c) {
+    var t = c.querySelector('.turn'), quick = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (quick || !t.animate) { c.classList.toggle('played'); return; }
+    t.animate([{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], { duration: 160, easing: 'ease-in' }).onfinish = function () {
+      c.classList.toggle('played');
+      t.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: 160, easing: 'ease-out' });
+    };
+  }
+  document.addEventListener('click', function (e) { var c = e.target.closest('.card'); if (c) turn(c); });
   document.getElementById('deal').addEventListener('click', deal);
   deal();
 </script>
