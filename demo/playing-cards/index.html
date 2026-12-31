@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head>
+  <script src="/theme.js"></script>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Agency work as playing cards: red asks, black acts." />
+  <title>Playing cards | Ronin Hosted</title>
+  <link rel="icon" href="/nin-mark.svg" type="image/svg+xml" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: light)" /><link rel="icon" href="/nin-mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" /><link rel="icon" href="/nin-mark-dark-32.png" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" /><link rel="apple-touch-icon" href="/apple-touch-icon-180.png" sizes="180x180" /><link rel="stylesheet" href="/ronin-tokens.css" /><link rel="stylesheet" href="/site.css" /><link rel="stylesheet" href="/explainers/pbs.css" /><link rel="stylesheet" href="/demo/demo.css" />
+  <style>
+  :root { --ink:#141414; --soft:#77736e; --pale:#d4d0ca; --red:#a61f1c; }
+  .cards-page .felt { background:#1f4d3a; border-radius:28px; padding:48px 40px 56px; margin-top:var(--space-section, 48px); }
+  .cards-page .lane { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; }
+  .cards-page .lane + .lane { margin-top:44px; }
+  .cards-page .felt .card { font-size:10px; color:var(--ink); }
+  .cards-page .deal { margin-top:28px; display:flex; justify-content:center; }
+  .cards-page .deal button { font:inherit; padding:8px 22px; border:1.5px solid var(--ink); border-radius:6px; background:#fff; cursor:pointer; }
+  .cards-page .felt { font:15px/1.5 -apple-system, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
+  .cards-page .ask, .cards-page .say, .cards-page .ix b, .cards-page .words { font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,serif; font-weight:400; }
+  .cards-page .felt p { margin:0; }
+  .card, .card * { box-sizing:border-box; }
+  .red { --c:var(--red); } .black { --c:var(--ink); }
+  .m { width:1em; height:1em; fill:currentColor; display:block; }
+
+  /* the card: every size in em */
+  .card { font-size:13px; line-height:1.38; width:19em; height:26.6em; flex:none; position:relative; perspective:70em; cursor:pointer; user-select:none; -webkit-user-select:none; }
+  .card.fixed { cursor:default; }
+  .turn { position:absolute; inset:0; transform-style:preserve-3d; -webkit-transform-style:preserve-3d; transition:transform .5s cubic-bezier(.3,.7,.2,1); }
+  .played .turn { transform:rotateY(180deg); }
+  .face { position:absolute; inset:0; border-radius:1em; border:1.5px solid var(--ink); box-shadow:0 4px 0 var(--ink); backface-visibility:hidden; -webkit-backface-visibility:hidden; overflow:hidden; }
+  .front { background:#fff; transform:rotateY(180deg); padding:1.3em 1.5em; }
+
+  /* the back: full bleed, a fine printed lattice inside a hairline frame */
+  .back { background:var(--c); color:#fff; border-color:var(--c); }
+  .back::before { content:""; position:absolute; inset:.6em; border:1px solid rgba(255,255,255,.5); border-radius:.55em;
+    background:
+      repeating-linear-gradient(45deg, rgba(255,255,255,.085) 0 1px, transparent 1px .62em),
+      repeating-linear-gradient(-45deg, rgba(255,255,255,.085) 0 1px, transparent 1px .62em); }
+  .back::after { content:""; position:absolute; left:2.4em; right:2.4em; top:50%; height:12.4em; transform:translateY(-50%);
+    background:radial-gradient(ellipse at center, var(--c) 52%, transparent 72%); }
+  .ask { position:absolute; z-index:1; left:.9em; right:.9em; top:50%; transform:translateY(-50%); text-align:center; font-size:1.95em; line-height:1.12; letter-spacing:-0.01em; }
+
+  .ix { position:absolute; z-index:1; top:1.2em; left:1.45em; display:flex; flex-direction:column; align-items:center; line-height:1; min-width:2em; }
+  .ix.r { top:auto; left:auto; bottom:1.2em; right:1.45em; transform:rotate(180deg); }
+  .ix b { font-size:1.95em; letter-spacing:-0.02em; }
+  .ix .m { margin-top:.35em; }
+  .front .ix { color:var(--c); }
+  .back .ix { background:var(--c); padding:.15em .1em .3em; top:1.05em; left:1.35em; }
+  .back .ix.r { top:auto; left:auto; bottom:1.05em; right:1.35em; }
+
+  .body { margin-top:5.1em; }
+  .subj { font-size:.92em; color:var(--soft); }
+  .say { font-size:1.8em; line-height:1.14; letter-spacing:-0.01em; margin-top:.3em; }
+  .show { margin-top:1em; color:var(--soft); font-variant-numeric:tabular-nums; }
+  .show b { color:var(--ink); font-weight:500; }
+  .row { display:flex; justify-content:space-between; }
+  .row em { font-style:normal; font-weight:600; color:var(--c); display:inline-block; min-width:1.4em; text-align:right; }
+  .figure { height:.62em; border-radius:.31em; background:var(--pale); overflow:hidden; margin-bottom:.8em; }
+  .figure i { display:block; height:100%; background:var(--c); }
+  .words { font-style:italic; font-size:1.15em; line-height:1.25; color:var(--ink); border-left:2px solid var(--c); padding-left:.7em; }
+  .words s { display:block; font-size:.86em; color:var(--soft); text-decoration-thickness:1px; margin-top:.2em; }
+  .more { margin-top:.6em; }
+  .undo { margin-top:1em; } .undo span { text-decoration:underline; text-underline-offset:.2em; }
+  .meta { position:absolute; left:1.5em; right:3.2em; bottom:1.25em; font-size:.92em; color:var(--soft); font-variant-numeric:tabular-nums; }
+
+  
+  .cards-page .face { box-shadow:0 3px 0 rgba(0,0,0,.45); }
+  .cards-page .front { border-color:#141414; }
+  @media (max-width:640px) { .cards-page .felt { padding:28px 12px 36px; } .cards-page .felt .card { font-size:8px; } }
+  </style>
+  <link rel="alternate" type="text/markdown" href="/llms.txt" />
+</head><body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paid" viewBox="0 0 16 16"><path d="M8 0l6.5 8L8 16 1.5 8z"/></symbol>
+  <symbol id="seo" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 1a7 7 0 110 14A7 7 0 018 1zm0 3.6a3.4 3.4 0 100 6.8 3.4 3.4 0 000-6.8z"/></symbol>
+  <symbol id="riv" viewBox="0 0 16 16"><path d="M0 14.5L5.6 3l3 6.2L10.9 5 16 14.5z"/></symbol>
+</svg>
+  <header class="site-header"><div class="site-header__inner"><a class="brand" href="/"><img src="/nin-mark.svg" alt="Ronin" /><span class="brand-name">RONIN</span></a><nav class="site-nav" aria-label="Primary"><a href="/#why">Why Ronin</a><a href="/#work">How you work</a><a href="/#your-work">Your Work</a><a href="/#pricing">Pricing</a><a href="/explainers/">Explainers</a><a href="/#hosted">Get Ronin Hosted</a></nav></div></header>
+  <main class="page demo cards-page">
+    <section class="pbs-hero demo-top">
+      <h1 class="display">Playing cards</h1>
+      <p class="lede">An agency's work, one card at a time. Red asks a question. Black does one job. Turn a card over to see what it found or what it did.</p>
+    </section>
+    <div class="felt">
+      <div class="lane" id="board"></div>
+      <div class="lane" id="hand"></div>
+    </div>
+    <div class="deal"><button type="button" id="deal">Deal again</button></div>
+  </main><footer class="site-footer"><span>Ronin Hosted · Jonction Services sp. z o.o.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a> · <a href="/agents/">For AI agents</a></span></footer>
+<script>
+  var DECK = ["<div class=\"card red\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">Are there broken links?</p><span class=\"ix r\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Broken internal links</p><p class=\"say\">7 broken links.</p><div class=\"show\"><div><b>/fitting</b> from 3 pages</div><div><b>/team-2019</b> from 2 pages</div><div><b>/sale-2025</b> from 1 page</div><div><b>/skins/glue</b> from 1 page</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 214 pages<br>Thu 31 Dec \u00b7 09:46</div><span class=\"ix r\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>", "<div class=\"card red\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">Are there broken links?</p><span class=\"ix r\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Broken internal links</p><p class=\"say\">No broken links.</p><div class=\"show\"><div><b>1,930</b> links checked</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 214 pages<br>Thu 31 Dec \u00b7 09:46</div><span class=\"ix r\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>", "<div class=\"card red\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>34</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">Is the site in Google?</p><span class=\"ix r\"><b>34</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>34</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Indexing and crawl errors</p><p class=\"say\">412 of 460 pages are in Google.</p><div class=\"show\"><div class=\"figure\"><i style=\"width:89.6%\"></i></div><div><b>31</b> blocked by robots.txt</div><div><b>17</b> not found</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 460 pages<br>Thu 31 Dec \u00b7 09:44</div><span class=\"ix r\"><b>34</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>", "<div class=\"card red\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>22</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">What ranking changed?</p><span class=\"ix r\"><b>22</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>22</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Keyword ranking changes</p><p class=\"say\">2 slipped, 1 rose.</p><div class=\"show\"><div class=\"row\"><b>touring skis</b><span>4 \u2192 <em>9</em></span></div><div class=\"row\"><b>ski skins</b><span>7 \u2192 <em>12</em></span></div><div class=\"row\"><b>splitboards</b><span>11 \u2192 <em>8</em></span></div><div>9 the same</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 12 keywords<br>Thu 31 Dec, against 24 Dec</div><span class=\"ix r\"><b>22</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>", "<div class=\"card red\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>15</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span><p class=\"ask\">Are the ads tiring?</p><span class=\"ix r\"><b>15</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>15</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span><div class=\"body\"><p class=\"subj\">Creative fatigue \u00b7 Google Ads</p><p class=\"say\">2 of 14 ads are tiring.</p><div class=\"show\"><div class=\"row\"><b>Powder day</b><span>4.1% \u2192 <em>1.9%</em></span></div><div class=\"row\"><b>First tracks</b><span>3.6% \u2192 <em>2.0%</em></span></div><div>12 holding</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 14 ads<br>Thu 31 Dec, against 3 Dec</div><span class=\"ix r\"><b>15</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span></div></div></div>", "<div class=\"card red\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>41</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#riv\"/></svg></span><p class=\"ask\">What did rivals change?</p><span class=\"ix r\"><b>41</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#riv\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>41</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#riv\"/></svg></span><div class=\"body\"><p class=\"subj\">Rival homepages</p><p class=\"say\">Hochgrat now leads with free fitting.</p><div class=\"show\"><div class=\"words\">Free binding fitting until 6 January<s>Skis built in the Allg\u00e4u</s></div><div class=\"more\"><b>hochgrat.example</b> since 16 Dec</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 5 rivals<br>Thu 31 Dec \u00b7 09:40</div><span class=\"ix r\"><b>41</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#riv\"/></svg></span></div></div></div>", "<div class=\"card black\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">Mend the broken links.</p><span class=\"ix r\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Broken internal links</p><p class=\"say\">7 links mended.</p><div class=\"show\"><div><b>5</b> repointed</div><div><b>2</b> removed</div></div><p class=\"undo\"><span>Undo</span></p></div><div class=\"meta\">Alpenglow Skis \u00b7 6 pages<br>Thu 31 Dec \u00b7 09:47</div><span class=\"ix r\"><b>27</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>", "<div class=\"card black\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>1</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span><p class=\"ask\">Pause the underperforming ads.</p><span class=\"ix r\"><b>1</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>1</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span><div class=\"body\"><p class=\"subj\">Underperforming ads \u00b7 Google Ads</p><p class=\"say\">3 ads paused.</p><div class=\"show\"><div class=\"row\"><b>Powder day</b><span>\u00a396 a lead</span></div><div class=\"row\"><b>Last lift</b><span>\u00a388 a lead</span></div><div class=\"row\"><b>Spring sale</b><span>no leads</span></div></div><p class=\"undo\"><span>Undo</span></p></div><div class=\"meta\">Alpenglow Skis \u00b7 14 ads<br>Thu 31 Dec \u00b7 10:06</div><span class=\"ix r\"><b>1</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#paid\"/></svg></span></div></div></div>", "<div class=\"card black\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">Write alt text for images that have none.</p><span class=\"ix r\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Image alt text</p><p class=\"say\">18 alt texts written.</p><div class=\"show\"><div class=\"words\">Skier climbing a ridge at dawn on touring skis</div><div class=\"more\"><b>/touring-skis</b> hero.jpg<br>and 17 more</div></div><p class=\"undo\"><span>Undo</span></p></div><div class=\"meta\">Alpenglow Skis \u00b7 312 images<br>Thu 31 Dec \u00b7 09:58</div><span class=\"ix r\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>", "<div class=\"card black\"><div class=\"turn\"><div class=\"face back\"><span class=\"ix\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><p class=\"ask\">Write alt text for images that have none.</p><span class=\"ix r\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div><div class=\"face front\"><span class=\"ix\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span><div class=\"body\"><p class=\"subj\">Image alt text</p><p class=\"say\">No image is without alt text.</p><div class=\"show\"><div><b>312</b> images checked</div></div></div><div class=\"meta\">Alpenglow Skis \u00b7 312 images<br>Thu 31 Dec \u00b7 09:58</div><span class=\"ix r\"><b>26</b><svg class=\"m\" aria-hidden=\"true\"><use href=\"#seo\"/></svg></span></div></div></div>"];
+  function ask(c) { var m = c.match(/<p class="ask">([\s\S]*?)<\/p>/); return m ? m[1] : c; }
+  function deal() {
+    var seen = {}, pool = DECK.slice().sort(function () { return Math.random() - .5; }).filter(function (c) { var k = ask(c); if (seen[k]) return false; seen[k] = 1; return true; });
+    document.getElementById('board').innerHTML = pool.slice(0, 5).join('');
+    document.getElementById('hand').innerHTML = pool.slice(5, 7).join('');
+  }
+  document.addEventListener('click', function (e) { var c = e.target.closest('.card'); if (c) c.classList.toggle('played'); });
+  document.getElementById('deal').addEventListener('click', deal);
+  deal();
+</script>
+</body></html>
